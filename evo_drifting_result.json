@@ -1,0 +1,28 @@
+{
+  "current": {
+    "lr": 0.01,
+    "mut": 0.1,
+    "elite": 0.1
+  },
+  "target": {
+    "lr": 0.05,
+    "mut": 0.05,
+    "elite": 0.2
+  },
+  "evolved": {
+    "lr": 0.009999523817435588,
+    "mut": 0.09999952381743549,
+    "elite": 0.09999952381743549
+  },
+  "report": {
+    "total_evolutions": 1,
+    "equilibrium_rate": 0.0,
+    "avg_iterations": 50.0,
+    "config": {
+      "drift_lr": 0.1,
+      "equilibrium_threshold": 0.01,
+      "max_iterations": 50
+    }
+  },
+  "timestamp": "2026-02-06T06:36:28.296256"
+}

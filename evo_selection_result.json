@@ -1,0 +1,20 @@
+{
+  "cycle_result": {
+    "goals_generated": 5,
+    "goals_selected": 5,
+    "selection_rate": 1.0,
+    "value_violations": 0,
+    "recommendations": {
+      "popular_goal_types": [
+        "提高性能",
+        "优化资源",
+        "增强学习"
+      ],
+      "fitness_threshold": 0.6,
+      "value_boundaries": 5,
+      "total_goals": 5,
+      "selection_rate": 1.0
+    }
+  },
+  "timestamp": "2026-02-05T22:58:57.851019"
+}

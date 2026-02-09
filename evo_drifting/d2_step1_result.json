@@ -1,0 +1,13 @@
+{
+  "config": {
+    "drift_lr": 0.1,
+    "equilibrium_threshold": 0.01,
+    "max_iterations": 100
+  },
+  "num_runs": 10,
+  "equilibrium_rate": 0.0,
+  "first_equilibrium_iteration": null,
+  "avg_final_drift": 0.13058558307806917,
+  "decision": "FAIL",
+  "timestamp": "2026-02-06T19:18:41.374981"
+}

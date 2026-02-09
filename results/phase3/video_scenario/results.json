@@ -1,0 +1,37 @@
+{
+  "config": {
+    "alpha": 2.0,
+    "beta": 0.5,
+    "gamma": 0.1,
+    "delta": 0.2,
+    "epsilon": 0.08,
+    "fps": 30,
+    "duration_seconds": 60,
+    "output_dir": "results/phase3"
+  },
+  "results": {
+    "total_tasks": 1801,
+    "rejected": 1440,
+    "executed": 361,
+    "evolved": 0,
+    "total_energy": 112.41999999999965,
+    "total_data_mb": 384.3800000000002,
+    "tasks_by_type": {
+      "background": 768,
+      "motion_only": 107,
+      "full_analysis": 386,
+      "keyframe": 390,
+      "noise": 150
+    },
+    "decisions": {
+      "reject": 1440,
+      "execute": 361
+    },
+    "completion_rate": 0.20044419766796223,
+    "rejection_rate": 0.7995558023320377,
+    "energy_per_task": 0.06242087729039403,
+    "data_per_task": 0.21342587451415893,
+    "duration": 0.009000301361083984
+  },
+  "timestamp": "2026-02-05T10:39:41.489657"
+}

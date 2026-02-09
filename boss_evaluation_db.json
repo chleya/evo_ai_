@@ -1,0 +1,42 @@
+{
+  "records": [
+    {
+      "id": "eval_0001",
+      "project": "Test-Record-1",
+      "description": "提升自主演化智能，优化系统性能",
+      "decision": "APPROVED",
+      "alignment": 1.0,
+      "pros": [
+        "演化",
+        "智能",
+        "自主",
+        "优化",
+        "提升"
+      ],
+      "cons": [],
+      "reason": "Positive alignment (100%) with mission: 自主演化智能实现",
+      "mission": "自主演化智能实现",
+      "timestamp": "2026-02-05T21:10:50.551859"
+    },
+    {
+      "id": "eval_0002",
+      "project": "Test-Record-2",
+      "description": "添加新功能模块",
+      "decision": "APPROVED",
+      "alignment": 0.4,
+      "pros": [],
+      "cons": [],
+      "reason": "Positive alignment (40%) with mission: 自主演化智能实现",
+      "mission": "自主演化智能实现",
+      "timestamp": "2026-02-05T21:10:50.552858"
+    }
+  ],
+  "stats": {
+    "total": 2,
+    "approved": 2,
+    "rejected": 0,
+    "approval_rate": "100.0%",
+    "mission": "自主演化智能实现"
+  },
+  "last_updated": "2026-02-05T21:10:50.552858"
+}

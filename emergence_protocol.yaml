@@ -1,0 +1,116 @@
+# ============================================================================
+# 涌现检测协议配置文件
+# "真正涌现"标准判定系统
+# ============================================================================
+
+# 系统级配置
+system:
+  decision_cycle: 10  # 基础决策周期（时间单位）
+  min_detection_interval: 60  # 最小检测间隔（秒）
+  max_pattern_length: 1000  # 最大模式长度
+
+# 检测阈值配置
+thresholds:
+  # 1. 统计显著性 (Statistical Significance)
+  statistical:
+    # f_obs >= 3 × f_random
+    frequency_ratio: 3.0
+    # T_pattern >= 10 × 决策周期
+    min_duration_multiplier: 10.0
+    # 最小观测样本数
+    min_sample_size: 100
+    
+  # 2. 功能独立性 (Functional Irreducibility)
+  irreducibility:
+    # 预测失败率阈值（不可约简性）
+    min_irreducibility: 0.7
+    # 最小行为序列长度
+    min_behavior_length: 20
+    # 测试规则数量
+    min_rules_to_test: 3
+    
+  # 3. 可复现性 (Cross-Run Consistency)
+  reproducibility:
+    # 最小随机种子数
+    min_random_seeds: 3
+    # 最小初始能量分布数
+    min_energy_distributions: 2
+    # 最小一致性分数
+    min_consistency: 0.8
+    # 模式相似度阈值
+    pattern_similarity_threshold: 0.9
+    
+  # 4. 适应性价值 (Adaptive Value)
+  adaptive_value:
+    # 最小存活率提升
+    min_survival_improvement: 0.10  # 10%
+    # 最小能量增长率提升
+    min_energy_improvement: 0.15  # 15%
+    # 最小决策效率提升
+    min_efficiency_improvement: 0.10  # 10%
+    # 加权权重
+    weights:
+      survival: 0.4
+      energy: 0.3
+      efficiency: 0.3
+
+# 24小时监控配置
+monitoring:
+  enabled: true
+  check_interval: 300  # 5分钟检查间隔
+  alert_cooldown: 3600  # 告警冷却时间（秒）
+  log_retention_days: 30  # 日志保留天数
+  metrics_retention_days: 90  # 指标保留天数
+  
+  # 告警配置
+  alerts:
+    emergence_detected:
+      level: CRITICAL
+      notify: true
+    partial_detection:
+      level: WARNING
+      notify: false
+    monitoring_error:
+      level: ERROR
+      notify: true
+      
+  # 报告配置
+  reports:
+    daily:
+      enabled: true
+      time: "00:00"
+    weekly:
+      enabled: true
+      day: "Monday"
+      time: "00:00"
+    on_emergence:
+      enabled: true
+
+# 数据存储配置
+storage:
+  events_log: "emergence_events.log"
+  report_file: "emergence_report.md"
+  metrics_db: "emergence_metrics.db"
+  backup_enabled: true
+  backup_interval: 3600  # 1小时备份间隔
+
+# 性能配置
+performance:
+  max_concurrent_detections: 4
+  detection_timeout: 30  # 秒
+  cache_results: true
+  cache_ttl: 300  # 缓存TTL（秒）
+
+# 日志配置
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file_enabled: true
+  console_enabled: true
+  
+# 与现有监控系统集成
+integration:
+  monitoring_module: "monitoring"
+  hook_function: "on_emergence_detected"
+  metrics_endpoint: "/api/v1/metrics/emergence"
+  status_endpoint: "/api/v1/status/emergence"

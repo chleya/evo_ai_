@@ -1,0 +1,39 @@
+{
+  "session_start": "2026-02-05T20:59:00+08:00",
+  "last_check": "2026-02-05T22:53:00+08:00",
+  "check_count": 2,
+  "status": "running",
+  "alerts": [
+    {
+      "component": "Evo-Loop",
+      "issue": "Success rate below threshold",
+      "current": "62.5%",
+      "threshold": "70%",
+      "severity": "warning"
+    }
+  ],
+  "changes_detected": true,
+  "last_boss_notifications": 3,
+  "projects": {
+    "evo_ai": {
+      "status": "monitoring",
+      "last_checkpoint": "checkpoint_0h",
+      "health": "healthy",
+      "survival_rate": "99.0-99.3%",
+      "energy_level": "988-992"
+    },
+    "evo_memory": {
+      "status": "implemented",
+      "modules": ["pattern_matcher", "pattern_storage", "strategy_reuser"],
+      "health": "healthy"
+    },
+    "evo_loop": {
+      "status": "running",
+      "success_rate": 0.625,
+      "last_task": "task_1770295961",
+      "total_tasks": 8,
+      "completed": 5,
+      "avg_score": 0.5
+    }
+  }
+}

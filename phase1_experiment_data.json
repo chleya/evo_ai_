@@ -1,0 +1,36 @@
+{
+  "experiment_id": "phase1_dfa",
+  "timestamp": "2026-02-06T08:06:12.098816",
+  "config": {
+    "n_samples": 3000,
+    "n_features": 20,
+    "n_classes": 5,
+    "hidden_size": 100,
+    "learning_rate": 0.5,
+    "epochs": 200,
+    "batch_size": 64
+  },
+  "results": {
+    "final_accuracy": 1.0,
+    "convergence_curve": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "total_time": 1.749621868133545
+  },
+  "verification": {
+    "dfa_effective": true,
+    "no_backprop_used": true,
+    "forward_dynamics_valid": true,
+    "success_criteria_met": true
+  }
+}

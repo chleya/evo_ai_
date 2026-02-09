@@ -1,0 +1,187 @@
+{
+  "total_rounds": 3,
+  "total_tasks": 18,
+  "total_success": 17,
+  "overall_success_rate": 0.9444444444444444,
+  "agent_stats": {
+    "personal": {
+      "success": 15,
+      "total": 15
+    },
+    "dev": {
+      "success": 2,
+      "total": 2
+    },
+    "unknown": {
+      "success": 0,
+      "total": 1
+    }
+  },
+  "per_round": [
+    {
+      "round_tasks": 6,
+      "success": 6,
+      "failure": 0,
+      "success_rate": 1.0,
+      "results": [
+        {
+          "task_id": "test_001",
+          "assigned_agent": "personal",
+          "predicted_success": 0.8,
+          "actual_success": true,
+          "status": "success",
+          "execution_time": 0
+        },
+        {
+          "task_id": "test_002",
+          "assigned_agent": "personal",
+          "predicted_success": 0.5,
+          "actual_success": true,
+          "status": "success",
+          "execution_time": 0
+        },
+        {
+          "task_id": "test_003",
+          "assigned_agent": "dev",
+          "predicted_success": 0.65,
+          "actual_success": true,
+          "status": "success",
+          "execution_time": 0
+        },
+        {
+          "task_id": "test_004",
+          "assigned_agent": "personal",
+          "predicted_success": 0.8,
+          "actual_success": true,
+          "status": "success",
+          "execution_time": 0
+        },
+        {
+          "task_id": "test_005",
+          "assigned_agent": "personal",
+          "predicted_success": 0.8,
+          "actual_success": true,
+          "status": "success",
+          "execution_time": 0
+        },
+        {
+          "task_id": "test_006",
+          "assigned_agent": "personal",
+          "predicted_success": 0.8,
+          "actual_success": true,
+          "status": "success",
+          "execution_time": 0
+        }
+      ]
+    },
+    {
+      "round_tasks": 6,
+      "success": 5,
+      "failure": 1,
+      "success_rate": 0.8333333333333334,
+      "results": [
+        {
+          "task_id": "test_001",
+          "assigned_agent": "personal",
+          "predicted_success": 0.8,
+          "actual_success": true,
+          "status": "success",
+          "execution_time": 0
+        },
+        {
+          "task_id": "test_002",
+          "assigned_agent": "personal",
+          "predicted_success": 0.8,
+          "actual_success": true,
+          "status": "success",
+          "execution_time": 0
+        },
+        {
+          "task_id": "test_003",
+          "status": "failed",
+          "reason": "conflict"
+        },
+        {
+          "task_id": "test_004",
+          "assigned_agent": "personal",
+          "predicted_success": 0.8,
+          "actual_success": true,
+          "status": "success",
+          "execution_time": 0
+        },
+        {
+          "task_id": "test_005",
+          "assigned_agent": "personal",
+          "predicted_success": 0.8,
+          "actual_success": true,
+          "status": "success",
+          "execution_time": 0
+        },
+        {
+          "task_id": "test_006",
+          "assigned_agent": "personal",
+          "predicted_success": 0.8,
+          "actual_success": true,
+          "status": "success",
+          "execution_time": 0
+        }
+      ]
+    },
+    {
+      "round_tasks": 6,
+      "success": 6,
+      "failure": 0,
+      "success_rate": 1.0,
+      "results": [
+        {
+          "task_id": "test_001",
+          "assigned_agent": "personal",
+          "predicted_success": 0.8,
+          "actual_success": true,
+          "status": "success",
+          "execution_time": 0
+        },
+        {
+          "task_id": "test_002",
+          "assigned_agent": "personal",
+          "predicted_success": 0.8,
+          "actual_success": true,
+          "status": "success",
+          "execution_time": 0
+        },
+        {
+          "task_id": "test_003",
+          "assigned_agent": "personal",
+          "predicted_success": 0.8,
+          "actual_success": true,
+          "status": "success",
+          "execution_time": 0
+        },
+        {
+          "task_id": "test_004",
+          "assigned_agent": "personal",
+          "predicted_success": 0.8,
+          "actual_success": true,
+          "status": "success",
+          "execution_time": 0
+        },
+        {
+          "task_id": "test_005",
+          "assigned_agent": "personal",
+          "predicted_success": 0.8,
+          "actual_success": true,
+          "status": "success",
+          "execution_time": 0
+        },
+        {
+          "task_id": "test_006",
+          "assigned_agent": "dev",
+          "predicted_success": 0.65,
+          "actual_success": true,
+          "status": "success",
+          "execution_time": 0
+        }
+      ]
+    }
+  ]
+}

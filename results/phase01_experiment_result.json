@@ -1,0 +1,1683 @@
+{
+  "experiment_info": {
+    "phase": "Phase 0-1",
+    "num_agents": 8,
+    "max_cycles": 50,
+    "start_time": "2026-02-05T17:17:25.223122",
+    "end_time": "2026-02-05T17:17:25.225121",
+    "duration_seconds": 0.001999
+  },
+  "summary": {
+    "total_accepts": 90,
+    "total_rejects": 32,
+    "rejection_rate": 0.26229508196721313,
+    "avg_energy_final": 1.7821894064371093
+  },
+  "agents": [
+    {
+      "agent_id": 0,
+      "energy_level": 0.11780805381694215,
+      "task_value": 0.5,
+      "rejection_count": 11,
+      "acceptance_count": 11,
+      "energy_trajectory": [
+        90.85271745351166,
+        81.48393018831482,
+        72.1854900054969,
+        63.36268139847177,
+        52.75391495397572,
+        46.589444505282685,
+        37.830483670282575,
+        28.357100838820877,
+        15.94175798320991,
+        7.118949376184782,
+        0.11780805381694215
+      ]
+    },
+    {
+      "agent_id": 1,
+      "energy_level": 4.026347551247239,
+      "task_value": 0.5,
+      "rejection_count": 2,
+      "acceptance_count": 10,
+      "energy_trajectory": [
+        88.53484901572752,
+        79.82231038924805,
+        67.73667921037051,
+        57.550924819146324,
+        50.54978349677849,
+        38.80422517466408,
+        33.10621008827094,
+        20.97052844115226,
+        9.719571542225665,
+        4.026347551247239
+      ]
+    },
+    {
+      "agent_id": 2,
+      "energy_level": 3.9432053335500905,
+      "task_value": 0.5,
+      "rejection_count": 3,
+      "acceptance_count": 11,
+      "energy_trajectory": [
+        91.17719139297488,
+        81.86661684037193,
+        75.37727600560507,
+        66.31085546419123,
+        61.806806494124956,
+        49.76861354512514,
+        44.070598458732,
+        37.90612801003897,
+        29.69321675540743,
+        16.682112771491873,
+        3.9432053335500905
+      ]
+    },
+    {
+      "agent_id": 3,
+      "energy_level": 1.0475956153422565,
+      "task_value": 0.5,
+      "rejection_count": 1,
+      "acceptance_count": 11,
+      "energy_trajectory": [
+        91.17719139297488,
+        79.43140157258259,
+        65.38494052402098,
+        56.534931104731896,
+        45.34827500897071,
+        35.68175215152464,
+        30.14241241931424,
+        20.894745018559668,
+        15.355405286349267,
+        6.745610701735396,
+        1.0475956153422565
+      ]
+    },
+    {
+      "agent_id": 4,
+      "energy_level": 3.658662427633333,
+      "task_value": 0.5,
+      "rejection_count": 2,
+      "acceptance_count": 12,
+      "energy_trajectory": [
+        94.30198491360686,
+        83.95118123410978,
+        74.81830754926133,
+        69.81248496237292,
+        60.619192951397046,
+        48.410114967473156,
+        42.76223694934832,
+        36.717416090938194,
+        25.501389024733946,
+        19.456568166323816,
+        10.659803750001172,
+        3.658662427633333
+      ]
+    },
+    {
+      "agent_id": 5,
+      "energy_level": 0.38871165132572916,
+      "task_value": 0.5,
+      "rejection_count": 4,
+      "acceptance_count": 11,
+      "energy_trajectory": [
+        93.83552955130696,
+        85.01272094428184,
+        76.62269156454711,
+        63.61158758063155,
+        51.13426593944282,
+        42.314031266153684,
+        33.20581314346389,
+        20.19470915954833,
+        15.200862769724036,
+        5.928051383536129,
+        0.38871165132572916
+      ]
+    },
+    {
+      "agent_id": 6,
+      "energy_level": 0.5896513191117441,
+      "task_value": 0.5,
+      "rejection_count": 6,
+      "acceptance_count": 12,
+      "energy_trajectory": [
+        93.83552955130696,
+        88.13751446491382,
+        79.3147058578887,
+        71.21345228332952,
+        62.58937750161519,
+        51.60690608396976,
+        41.03075278079133,
+        34.02961145842349,
+        24.70863924120168,
+        11.827006137715284,
+        6.128991051322144,
+        0.5896513191117441
+      ]
+    },
+    {
+      "agent_id": 7,
+      "energy_level": 0.48553329946953916,
+      "task_value": 0.5,
+      "rejection_count": 3,
+      "acceptance_count": 12,
+      "energy_trajectory": [
+        94.30198491360686,
+        81.2908809296913,
+        68.27977694577574,
+        57.52763533784806,
+        52.73389956937216,
+        42.86336240740115,
+        35.86222108503331,
+        30.280271587757305,
+        24.740931855546904,
+        17.739790533179065,
+        6.183548385862679,
+        0.48553329946953916
+      ]
+    }
+  ],
+  "energy_trajectory": [
+    {
+      "cycle": 0,
+      "allocations": {
+        "valuable": 13.358307447541925,
+        "non_valuable": 44.75707098430064
+      },
+      "decisions": [
+        {
+          "agent_id": 0,
+          "task_id": 8,
+          "decision": "REJECTED",
+          "reason": "low_efficiency",
+          "efficiency": 0.01910730170178116
+        },
+        {
+          "agent_id": 1,
+          "task_id": 11,
+          "decision": "ACCEPTED",
+          "task_value": 0.6889958232463563,
+          "energy_before": 101.89315646326943,
+          "energy_after": 88.53484901572752
+        },
+        {
+          "agent_id": 2,
+          "task_id": 1,
+          "decision": "ACCEPTED",
+          "task_value": 0.019111408524628493,
+          "energy_before": 100.0,
+          "energy_after": 91.17719139297488
+        },
+        {
+          "agent_id": 3,
+          "task_id": 18,
+          "decision": "REJECTED",
+          "reason": "low_efficiency",
+          "efficiency": 0.017083237183934504
+        },
+        {
+          "agent_id": 4,
+          "task_id": 12,
+          "decision": "ACCEPTED",
+          "task_value": 0.1281233207701796,
+          "energy_before": 100.0,
+          "energy_after": 94.30198491360686
+        },
+        {
+          "agent_id": 5,
+          "task_id": 8,
+          "decision": "ACCEPTED",
+          "task_value": 0.30783520416698273,
+          "energy_before": 100.0,
+          "energy_after": 93.83552955130696
+        },
+        {
+          "agent_id": 6,
+          "task_id": 8,
+          "decision": "ACCEPTED",
+          "task_value": 0.30783520416698273,
+          "energy_before": 100.0,
+          "energy_after": 93.83552955130696
+        },
+        {
+          "agent_id": 7,
+          "task_id": 12,
+          "decision": "ACCEPTED",
+          "task_value": 0.1281233207701796,
+          "energy_before": 100.0,
+          "energy_after": 94.30198491360686
+        }
+      ],
+      "timestamp": "2026-02-05T17:17:25.224118"
+    },
+    {
+      "cycle": 1,
+      "allocations": {
+        "valuable": 22.978063702202693,
+        "non_valuable": 52.66645215932975
+      },
+      "decisions": [
+        {
+          "agent_id": 0,
+          "task_id": 15,
+          "decision": "REJECTED",
+          "reason": "low_efficiency",
+          "efficiency": 0.018408465730308056
+        },
+        {
+          "agent_id": 1,
+          "task_id": 3,
+          "decision": "ACCEPTED",
+          "task_value": 0.7686618597618599,
+          "energy_before": 91.43701959642394,
+          "energy_after": 79.82231038924805
+        },
+        {
+          "agent_id": 2,
+          "task_id": 5,
+          "decision": "ACCEPTED",
+          "task_value": 0.3432937256599773,
+          "energy_before": 91.17719139297488,
+          "energy_after": 81.86661684037193
+        },
+        {
+          "agent_id": 3,
+          "task_id": 1,
+          "decision": "ACCEPTED",
+          "task_value": 0.019111408524628493,
+          "energy_before": 100.0,
+          "energy_after": 91.17719139297488
+        },
+        {
+          "agent_id": 4,
+          "task_id": 0,
+          "decision": "ACCEPTED",
+          "task_value": 0.9400698761408186,
+          "energy_before": 95.3145357291366,
+          "energy_after": 83.95118123410978
+        },
+        {
+          "agent_id": 5,
+          "task_id": 1,
+          "decision": "ACCEPTED",
+          "task_value": 0.019111408524628493,
+          "energy_before": 93.83552955130696,
+          "energy_after": 85.01272094428184
+        },
+        {
+          "agent_id": 6,
+          "task_id": 12,
+          "decision": "ACCEPTED",
+          "task_value": 0.1281233207701796,
+          "energy_before": 93.83552955130696,
+          "energy_after": 88.13751446491382
+        },
+        {
+          "agent_id": 7,
+          "task_id": 7,
+          "decision": "ACCEPTED",
+          "task_value": 0.3207161783230297,
+          "energy_before": 94.30198491360686,
+          "energy_after": 81.2908809296913
+        }
+      ],
+      "timestamp": "2026-02-05T17:17:25.224118"
+    },
+    {
+      "cycle": 2,
+      "allocations": {
+        "valuable": 70.85864849115373,
+        "non_valuable": 21.833912590940688
+      },
+      "decisions": [
+        {
+          "agent_id": 0,
+          "task_id": 10,
+          "decision": "ACCEPTED",
+          "task_value": 0.630183314653021,
+          "energy_before": 102.70433272858563,
+          "energy_after": 90.85271745351166
+        },
+        {
+          "agent_id": 1,
+          "task_id": 11,
+          "decision": "ACCEPTED",
+          "task_value": 0.6889958232463563,
+          "energy_before": 81.09498665791244,
+          "energy_after": 67.73667921037051
+        },
+        {
+          "agent_id": 2,
+          "task_id": 6,
+          "decision": "ACCEPTED",
+          "task_value": 0.6695844056916295,
+          "energy_before": 84.09059841066251,
+          "energy_after": 75.37727600560507
+        },
+        {
+          "agent_id": 3,
+          "task_id": 19,
+          "decision": "ACCEPTED",
+          "task_value": 0.6661074528785167,
+          "energy_before": 93.38874123386029,
+          "energy_after": 79.43140157258259
+        },
+        {
+          "agent_id": 4,
+          "task_id": 3,
+          "decision": "ACCEPTED",
+          "task_value": 0.7686618597618599,
+          "energy_before": 86.43301675643721,
+          "energy_after": 74.81830754926133
+        },
+        {
+          "agent_id": 5,
+          "task_id": 0,
+          "decision": "ACCEPTED",
+          "task_value": 0.9400698761408186,
+          "energy_before": 87.98604605957392,
+          "energy_after": 76.62269156454711
+        },
+        {
+          "agent_id": 6,
+          "task_id": 1,
+          "decision": "REJECTED",
+          "reason": "low_efficiency",
+          "efficiency": 0.014417672276739702
+        },
+        {
+          "agent_id": 7,
+          "task_id": 7,
+          "decision": "ACCEPTED",
+          "task_value": 0.3207161783230297,
+          "energy_before": 81.2908809296913,
+          "energy_after": 68.27977694577574
+        }
+      ],
+      "timestamp": "2026-02-05T17:17:25.224118"
+    },
+    {
+      "cycle": 3,
+      "allocations": {
+        "valuable": 52.54085295936344,
+        "non_valuable": 28.91409051399686
+      },
+      "decisions": [
+        {
+          "agent_id": 0,
+          "task_id": 2,
+          "decision": "ACCEPTED",
+          "task_value": 0.652144968520902,
+          "energy_before": 92.50660777173705,
+          "energy_after": 81.48393018831482
+        },
+        {
+          "agent_id": 1,
+          "task_id": 10,
+          "decision": "ACCEPTED",
+          "task_value": 0.630183314653021,
+          "energy_before": 69.4025400942203,
+          "energy_after": 57.550924819146324
+        },
+        {
+          "agent_id": 2,
+          "task_id": 2,
+          "decision": "ACCEPTED",
+          "task_value": 0.652144968520902,
+          "energy_before": 77.33353304761347,
+          "energy_after": 66.31085546419123
+        },
+        {
+          "agent_id": 3,
+          "task_id": 17,
+          "decision": "ACCEPTED",
+          "task_value": 0.3862650301364978,
+          "energy_before": 79.43140157258259,
+          "energy_after": 65.38494052402098
+        },
+        {
+          "agent_id": 4,
+          "task_id": 14,
+          "decision": "ACCEPTED",
+          "task_value": 0.711614776298079,
+          "energy_before": 76.60475220474393,
+          "energy_after": 69.81248496237292
+        },
+        {
+          "agent_id": 5,
+          "task_id": 18,
+          "decision": "REJECTED",
+          "reason": "low_efficiency",
+          "efficiency": 0.033210609401855724
+        },
+        {
+          "agent_id": 6,
+          "task_id": 1,
+          "decision": "ACCEPTED",
+          "task_value": 0.019111408524628493,
+          "energy_before": 88.13751446491382,
+          "energy_after": 79.3147058578887
+        },
+        {
+          "agent_id": 7,
+          "task_id": 10,
+          "decision": "ACCEPTED",
+          "task_value": 0.630183314653021,
+          "energy_before": 69.37925061292204,
+          "energy_after": 57.52763533784806
+        }
+      ],
+      "timestamp": "2026-02-05T17:17:25.224118"
+    },
+    {
+      "cycle": 4,
+      "allocations": {
+        "valuable": 47.58527577036695,
+        "non_valuable": 33.13057835440655
+      },
+      "decisions": [
+        {
+          "agent_id": 0,
+          "task_id": 0,
+          "decision": "ACCEPTED",
+          "task_value": 0.9400698761408186,
+          "energy_before": 83.54884450052371,
+          "energy_after": 72.1854900054969
+        },
+        {
+          "agent_id": 1,
+          "task_id": 13,
+          "decision": "REJECTED",
+          "reason": "low_efficiency",
+          "efficiency": 0.008672249482162652
+        },
+        {
+          "agent_id": 2,
+          "task_id": 14,
+          "decision": "ACCEPTED",
+          "task_value": 0.711614776298079,
+          "energy_before": 68.59907373649597,
+          "energy_after": 61.806806494124956
+        },
+        {
+          "agent_id": 3,
+          "task_id": 3,
+          "decision": "ACCEPTED",
+          "task_value": 0.7686618597618599,
+          "energy_before": 68.14964031190777,
+          "energy_after": 56.534931104731896
+        },
+        {
+          "agent_id": 4,
+          "task_id": 8,
+          "decision": "REJECTED",
+          "reason": "low_efficiency",
+          "efficiency": 0.007643020840403847
+        },
+        {
+          "agent_id": 5,
+          "task_id": 7,
+          "decision": "REJECTED",
+          "reason": "low_efficiency",
+          "efficiency": 0.02249037935112507
+        },
+        {
+          "agent_id": 6,
+          "task_id": 2,
+          "decision": "ACCEPTED",
+          "task_value": 0.652144968520902,
+          "energy_before": 82.23612986675175,
+          "energy_after": 71.21345228332952
+        },
+        {
+          "agent_id": 7,
+          "task_id": 14,
+          "decision": "ACCEPTED",
+          "task_value": 0.711614776298079,
+          "energy_before": 59.526166811743174,
+          "energy_after": 52.73389956937216
+        }
+      ],
+      "timestamp": "2026-02-05T17:17:25.224118"
+    },
+    {
+      "cycle": 5,
+      "allocations": {
+        "valuable": 50.42954763077131,
+        "non_valuable": 31.0909247707042
+      },
+      "decisions": [
+        {
+          "agent_id": 0,
+          "task_id": 16,
+          "decision": "REJECTED",
+          "reason": "low_efficiency",
+          "efficiency": 0.017241623021411828
+        },
+        {
+          "agent_id": 1,
+          "task_id": 15,
+          "decision": "ACCEPTED",
+          "task_value": 0.0977500075963163,
+          "energy_before": 57.55092481914633,
+          "energy_after": 50.54978349677849
+        },
+        {
+          "agent_id": 2,
+          "task_id": 4,
+          "decision": "ACCEPTED",
+          "task_value": 0.9221350234445425,
+          "energy_before": 63.79037132128627,
+          "energy_after": 49.76861354512514
+        },
+        {
+          "agent_id": 3,
+          "task_id": 4,
+          "decision": "ACCEPTED",
+          "task_value": 0.9221350234445425,
+          "energy_before": 59.37003278513184,
+          "energy_after": 45.34827500897071
+        },
+        {
+          "agent_id": 4,
+          "task_id": 16,
+          "decision": "REJECTED",
+          "reason": "low_efficiency",
+          "efficiency": 0.016584999575516284
+        },
+        {
+          "agent_id": 5,
+          "task_id": 7,
+          "decision": "ACCEPTED",
+          "task_value": 0.3207161783230297,
+          "energy_before": 76.62269156454711,
+          "energy_after": 63.61158758063155
+        },
+        {
+          "agent_id": 6,
+          "task_id": 0,
+          "decision": "ACCEPTED",
+          "task_value": 0.9400698761408186,
+          "energy_before": 73.952731996642,
+          "energy_after": 62.58937750161519
+        },
+        {
+          "agent_id": 7,
+          "task_id": 2,
+          "decision": "ACCEPTED",
+          "task_value": 0.652144968520902,
+          "energy_before": 53.88603999082339,
+          "energy_after": 42.86336240740115
+        }
+      ],
+      "timestamp": "2026-02-05T17:17:25.224118"
+    },
+    {
+      "cycle": 6,
+      "allocations": {
+        "valuable": 50.892743024758104,
+        "non_valuable": 32.69898118896907
+      },
+      "decisions": [
+        {
+          "agent_id": 0,
+          "task_id": 18,
+          "decision": "REJECTED",
+          "reason": "low_efficiency",
+          "efficiency": 0.01505286419419723
+        },
+        {
+          "agent_id": 1,
+          "task_id": 13,
+          "decision": "REJECTED",
+          "reason": "low_efficiency",
+          "efficiency": 0.03143817804791672
+        },
+        {
+          "agent_id": 2,
+          "task_id": 12,
+          "decision": "ACCEPTED",
+          "task_value": 0.1281233207701796,
+          "energy_before": 49.76861354512514,
+          "energy_after": 44.070598458732
+        },
+        {
+          "agent_id": 3,
+          "task_id": 0,
+          "decision": "ACCEPTED",
+          "task_value": 0.9400698761408186,
+          "energy_before": 47.045106646551446,
+          "energy_after": 35.68175215152464
+        },
+        {
+          "agent_id": 4,
+          "task_id": 3,
+          "decision": "ACCEPTED",
+          "task_value": 0.7686618597618599,
+          "energy_before": 72.23390215857293,
+          "energy_after": 60.619192951397046
+        },
+        {
+          "agent_id": 5,
+          "task_id": 19,
+          "decision": "ACCEPTED",
+          "task_value": 0.6661074528785167,
+          "energy_before": 65.09160560072053,
+          "energy_after": 51.13426593944282
+        },
+        {
+          "agent_id": 6,
+          "task_id": 19,
+          "decision": "ACCEPTED",
+          "task_value": 0.6661074528785167,
+          "energy_before": 65.56424574524746,
+          "energy_after": 51.60690608396976
+        },
+        {
+          "agent_id": 7,
+          "task_id": 15,
+          "decision": "ACCEPTED",
+          "task_value": 0.0977500075963163,
+          "energy_before": 42.863362407401155,
+          "energy_after": 35.86222108503331
+        }
+      ],
+      "timestamp": "2026-02-05T17:17:25.224118"
+    },
+    {
+      "cycle": 7,
+      "allocations": {
+        "valuable": 57.08597805339333,
+        "non_valuable": 27.37325232315109
+      },
+      "decisions": [
+        {
+          "agent_id": 0,
+          "task_id": 1,
+          "decision": "ACCEPTED",
+          "task_value": 0.019111408524628493,
+          "energy_before": 72.1854900054969,
+          "energy_after": 63.36268139847177
+        },
+        {
+          "agent_id": 1,
+          "task_id": 11,
+          "decision": "ACCEPTED",
+          "task_value": 0.6889958232463563,
+          "energy_before": 52.16253262220601,
+          "energy_after": 38.80422517466408
+        },
+        {
+          "agent_id": 2,
+          "task_id": 7,
+          "decision": "REJECTED",
+          "reason": "low_efficiency",
+          "efficiency": 0.04883169164497602
+        },
+        {
+          "agent_id": 3,
+          "task_id": 16,
+          "decision": "ACCEPTED",
+          "task_value": 0.3138859853243959,
+          "energy_before": 35.68175215152464,
+          "energy_after": 30.14241241931424
+        },
+        {
+          "agent_id": 4,
+          "task_id": 19,
+          "decision": "ACCEPTED",
+          "task_value": 0.6661074528785167,
+          "energy_before": 62.36745462875086,
+          "energy_after": 48.410114967473156
+        },
+        {
+          "agent_id": 5,
+          "task_id": 0,
+          "decision": "ACCEPTED",
+          "task_value": 0.9400698761408186,
+          "energy_before": 53.67738576118049,
+          "energy_after": 42.314031266153684
+        },
+        {
+          "agent_id": 6,
+          "task_id": 3,
+          "decision": "ACCEPTED",
+          "task_value": 0.7686618597618599,
+          "energy_before": 52.64546198796722,
+          "energy_after": 41.03075278079133
+        },
+        {
+          "agent_id": 7,
+          "task_id": 14,
+          "decision": "ACCEPTED",
+          "task_value": 0.711614776298079,
+          "energy_before": 37.072538830128316,
+          "energy_after": 30.280271587757305
+        }
+      ],
+      "timestamp": "2026-02-05T17:17:25.224118"
+    },
+    {
+      "cycle": 8,
+      "allocations": {
+        "valuable": 29.666560100867223,
+        "non_valuable": 45.20460404668489
+      },
+      "decisions": [
+        {
+          "agent_id": 0,
+          "task_id": 16,
+          "decision": "REJECTED",
+          "reason": "low_efficiency",
+          "efficiency": 0.049798755547357944
+        },
+        {
+          "agent_id": 1,
+          "task_id": 12,
+          "decision": "ACCEPTED",
+          "task_value": 0.1281233207701796,
+          "energy_before": 38.80422517466408,
+          "energy_after": 33.10621008827094
+        },
+        {
+          "agent_id": 2,
+          "task_id": 7,
+          "decision": "REJECTED",
+          "reason": "low_efficiency",
+          "efficiency": 0.013340474390807978
+        },
+        {
+          "agent_id": 3,
+          "task_id": 10,
+          "decision": "ACCEPTED",
+          "task_value": 0.630183314653021,
+          "energy_before": 32.74636029363364,
+          "energy_after": 20.894745018559668
+        },
+        {
+          "agent_id": 4,
+          "task_id": 14,
+          "decision": "ACCEPTED",
+          "task_value": 0.711614776298079,
+          "energy_before": 49.55450419171933,
+          "energy_after": 42.76223694934832
+        },
+        {
+          "agent_id": 5,
+          "task_id": 2,
+          "decision": "ACCEPTED",
+          "task_value": 0.652144968520902,
+          "energy_before": 44.228490726886136,
+          "energy_after": 33.20581314346389
+        },
+        {
+          "agent_id": 6,
+          "task_id": 15,
+          "decision": "ACCEPTED",
+          "task_value": 0.0977500075963163,
+          "energy_before": 41.03075278079133,
+          "energy_after": 34.02961145842349
+        },
+        {
+          "agent_id": 7,
+          "task_id": 13,
+          "decision": "REJECTED",
+          "reason": "low_efficiency",
+          "efficiency": 0.004961584773290613
+        }
+      ],
+      "timestamp": "2026-02-05T17:17:25.224118"
+    },
+    {
+      "cycle": 9,
+      "allocations": {
+        "valuable": 13.957339661277704,
+        "non_valuable": 54.84951847156549
+      },
+      "decisions": [
+        {
+          "agent_id": 0,
+          "task_id": 16,
+          "decision": "REJECTED",
+          "reason": "low_efficiency",
+          "efficiency": 0.03309889789673611
+        },
+        {
+          "agent_id": 1,
+          "task_id": 19,
+          "decision": "ACCEPTED",
+          "task_value": 0.6661074528785167,
+          "energy_before": 34.92786810242997,
+          "energy_after": 20.97052844115226
+        },
+        {
+          "agent_id": 2,
+          "task_id": 8,
+          "decision": "ACCEPTED",
+          "task_value": 0.30783520416698273,
+          "energy_before": 44.07059845873201,
+          "energy_after": 37.90612801003897
+        },
+        {
+          "agent_id": 3,
+          "task_id": 16,
+          "decision": "ACCEPTED",
+          "task_value": 0.3138859853243959,
+          "energy_before": 20.894745018559668,
+          "energy_after": 15.355405286349267
+        },
+        {
+          "agent_id": 4,
+          "task_id": 18,
+          "decision": "ACCEPTED",
+          "task_value": 0.3675780086858123,
+          "energy_before": 42.76223694934832,
+          "energy_after": 36.717416090938194
+        },
+        {
+          "agent_id": 5,
+          "task_id": 7,
+          "decision": "ACCEPTED",
+          "task_value": 0.3207161783230297,
+          "energy_before": 33.20581314346389,
+          "energy_after": 20.19470915954833
+        },
+        {
+          "agent_id": 6,
+          "task_id": 7,
+          "decision": "REJECTED",
+          "reason": "low_efficiency",
+          "efficiency": 0.014938907942850708
+        },
+        {
+          "agent_id": 7,
+          "task_id": 16,
+          "decision": "ACCEPTED",
+          "task_value": 0.3138859853243959,
+          "energy_before": 30.280271587757305,
+          "energy_after": 24.740931855546904
+        }
+      ],
+      "timestamp": "2026-02-05T17:17:25.224118"
+    },
+    {
+      "cycle": 10,
+      "allocations": {
+        "valuable": 50.59503499380384,
+        "non_valuable": 38.25285753011907
+      },
+      "decisions": [
+        {
+          "agent_id": 0,
+          "task_id": 5,
+          "decision": "REJECTED",
+          "reason": "low_efficiency",
+          "efficiency": 0.029218997210440283
+        },
+        {
+          "agent_id": 1,
+          "task_id": 11,
+          "decision": "ACCEPTED",
+          "task_value": 0.6889958232463563,
+          "energy_before": 23.07787898976759,
+          "energy_after": 9.719571542225665
+        },
+        {
+          "agent_id": 2,
+          "task_id": 1,
+          "decision": "REJECTED",
+          "reason": "low_efficiency",
+          "efficiency": 0.031041775745037865
+        },
+        {
+          "agent_id": 3,
+          "task_id": 0,
+          "decision": "ACCEPTED",
+          "task_value": 0.9400698761408186,
+          "energy_before": 18.108965196762206,
+          "energy_after": 6.745610701735396
+        },
+        {
+          "agent_id": 4,
+          "task_id": 4,
+          "decision": "ACCEPTED",
+          "task_value": 0.9221350234445425,
+          "energy_before": 39.52314680089508,
+          "energy_after": 25.501389024733946
+        },
+        {
+          "agent_id": 5,
+          "task_id": 8,
+          "decision": "REJECTED",
+          "reason": "low_efficiency",
+          "efficiency": 0.009303417958458297
+        },
+        {
+          "agent_id": 6,
+          "task_id": 10,
+          "decision": "ACCEPTED",
+          "task_value": 0.630183314653021,
+          "energy_before": 36.560254516275656,
+          "energy_after": 24.70863924120168
+        },
+        {
+          "agent_id": 7,
+          "task_id": 13,
+          "decision": "REJECTED",
+          "reason": "low_efficiency",
+          "efficiency": 0.0046013252609282546
+        }
+      ],
+      "timestamp": "2026-02-05T17:17:25.224118"
+    },
+    {
+      "cycle": 11,
+      "allocations": {
+        "valuable": 51.92285917698389,
+        "non_valuable": 20.5656445518284
+      },
+      "decisions": [
+        {
+          "agent_id": 0,
+          "task_id": 11,
+          "decision": "ACCEPTED",
+          "task_value": 0.6889958232463563,
+          "energy_before": 66.11222240151764,
+          "energy_after": 52.75391495397572
+        },
+        {
+          "agent_id": 1,
+          "task_id": 14,
+          "decision": "ACCEPTED",
+          "task_value": 0.711614776298079,
+          "energy_before": 10.818614793618249,
+          "energy_after": 4.026347551247239
+        },
+        {
+          "agent_id": 2,
+          "task_id": 2,
+          "decision": "ACCEPTED",
+          "task_value": 0.652144968520902,
+          "energy_before": 40.71589433882967,
+          "energy_after": 29.69321675540743
+        },
+        {
+          "agent_id": 3,
+          "task_id": 12,
+          "decision": "ACCEPTED",
+          "task_value": 0.1281233207701796,
+          "energy_before": 6.745610701735396,
+          "energy_after": 1.0475956153422565
+        },
+        {
+          "agent_id": 4,
+          "task_id": 18,
+          "decision": "ACCEPTED",
+          "task_value": 0.3675780086858123,
+          "energy_before": 25.501389024733946,
+          "energy_after": 19.456568166323816
+        },
+        {
+          "agent_id": 5,
+          "task_id": 14,
+          "decision": "ACCEPTED",
+          "task_value": 0.711614776298079,
+          "energy_before": 21.993130012095044,
+          "energy_after": 15.200862769724036
+        },
+        {
+          "agent_id": 6,
+          "task_id": 19,
+          "decision": "ACCEPTED",
+          "task_value": 0.6661074528785167,
+          "energy_before": 25.784345798992987,
+          "energy_after": 11.827006137715284
+        },
+        {
+          "agent_id": 7,
+          "task_id": 1,
+          "decision": "REJECTED",
+          "reason": "low_efficiency",
+          "efficiency": 0.01011735510776957
+        }
+      ],
+      "timestamp": "2026-02-05T17:17:25.224118"
+    },
+    {
+      "cycle": 12,
+      "allocations": {
+        "valuable": 11.02267758342224,
+        "non_valuable": 41.4124615757066
+      },
+      "decisions": [
+        {
+          "agent_id": 0,
+          "task_id": 18,
+          "decision": "REJECTED",
+          "reason": "low_efficiency",
+          "efficiency": 0.018543437621651986
+        },
+        {
+          "agent_id": 2,
+          "task_id": 7,
+          "decision": "ACCEPTED",
+          "task_value": 0.3207161783230297,
+          "energy_before": 29.693216755407434,
+          "energy_after": 16.682112771491873
+        },
+        {
+          "agent_id": 4,
+          "task_id": 2,
+          "decision": "ACCEPTED",
+          "task_value": 0.652144968520902,
+          "energy_before": 21.68248133342341,
+          "energy_after": 10.659803750001172
+        },
+        {
+          "agent_id": 5,
+          "task_id": 5,
+          "decision": "REJECTED",
+          "reason": "low_efficiency",
+          "efficiency": 0.04174009499066152
+        },
+        {
+          "agent_id": 6,
+          "task_id": 18,
+          "decision": "REJECTED",
+          "reason": "low_efficiency",
+          "efficiency": 0.024571902777687362
+        },
+        {
+          "agent_id": 7,
+          "task_id": 15,
+          "decision": "ACCEPTED",
+          "task_value": 0.0977500075963163,
+          "energy_before": 24.740931855546904,
+          "energy_after": 17.739790533179065
+        }
+      ],
+      "timestamp": "2026-02-05T17:17:25.224118"
+    },
+    {
+      "cycle": 13,
+      "allocations": {
+        "valuable": 39.65822475949815,
+        "non_valuable": 21.988420378086005
+      },
+      "decisions": [
+        {
+          "agent_id": 0,
+          "task_id": 8,
+          "decision": "ACCEPTED",
+          "task_value": 0.30783520416698273,
+          "energy_before": 52.75391495397572,
+          "energy_after": 46.589444505282685
+        },
+        {
+          "agent_id": 2,
+          "task_id": 4,
+          "decision": "ACCEPTED",
+          "task_value": 0.9221350234445425,
+          "energy_before": 17.964963109711224,
+          "energy_after": 3.9432053335500905
+        },
+        {
+          "agent_id": 4,
+          "task_id": 15,
+          "decision": "ACCEPTED",
+          "task_value": 0.0977500075963163,
+          "energy_before": 10.659803750001172,
+          "energy_after": 3.658662427633333
+        },
+        {
+          "agent_id": 5,
+          "task_id": 3,
+          "decision": "ACCEPTED",
+          "task_value": 0.7686618597618599,
+          "energy_before": 17.542760590712014,
+          "energy_after": 5.928051383536129
+        },
+        {
+          "agent_id": 6,
+          "task_id": 1,
+          "decision": "REJECTED",
+          "reason": "low_efficiency",
+          "efficiency": 0.006670751290290166
+        },
+        {
+          "agent_id": 7,
+          "task_id": 4,
+          "decision": "ACCEPTED",
+          "task_value": 0.9221350234445425,
+          "energy_before": 20.20530616202381,
+          "energy_after": 6.183548385862679
+        }
+      ],
+      "timestamp": "2026-02-05T17:17:25.224118"
+    },
+    {
+      "cycle": 14,
+      "allocations": {
+        "valuable": 11.363354495026808,
+        "non_valuable": 18.238496140971378
+      },
+      "decisions": [
+        {
+          "agent_id": 0,
+          "task_id": 0,
+          "decision": "ACCEPTED",
+          "task_value": 0.9400698761408186,
+          "energy_before": 49.19383816530939,
+          "energy_after": 37.830483670282575
+        },
+        {
+          "agent_id": 5,
+          "task_id": 16,
+          "decision": "ACCEPTED",
+          "task_value": 0.3138859853243959,
+          "energy_before": 5.928051383536129,
+          "energy_after": 0.38871165132572916
+        },
+        {
+          "agent_id": 6,
+          "task_id": 15,
+          "decision": "REJECTED",
+          "reason": "low_efficiency",
+          "efficiency": 0.04941584417203711
+        },
+        {
+          "agent_id": 7,
+          "task_id": 12,
+          "decision": "ACCEPTED",
+          "task_value": 0.1281233207701796,
+          "energy_before": 6.183548385862679,
+          "energy_after": 0.48553329946953916
+        }
+      ],
+      "timestamp": "2026-02-05T17:17:25.224118"
+    },
+    {
+      "cycle": 15,
+      "allocations": {
+        "valuable": 0,
+        "non_valuable": 18.494464254539018
+      },
+      "decisions": [
+        {
+          "agent_id": 0,
+          "task_id": 1,
+          "decision": "REJECTED",
+          "reason": "low_efficiency",
+          "efficiency": 0.002976711533409653
+        },
+        {
+          "agent_id": 6,
+          "task_id": 9,
+          "decision": "REJECTED",
+          "reason": "low_efficiency",
+          "efficiency": 0.010622497454370789
+        }
+      ],
+      "timestamp": "2026-02-05T17:17:25.224118"
+    },
+    {
+      "cycle": 16,
+      "allocations": {
+        "valuable": 11.851615275073975,
+        "non_valuable": 5.69801508639314
+      },
+      "decisions": [
+        {
+          "agent_id": 0,
+          "task_id": 10,
+          "decision": "ACCEPTED",
+          "task_value": 0.630183314653021,
+          "energy_before": 40.20871611389485,
+          "energy_after": 28.357100838820877
+        },
+        {
+          "agent_id": 6,
+          "task_id": 12,
+          "decision": "ACCEPTED",
+          "task_value": 0.1281233207701796,
+          "energy_before": 11.827006137715284,
+          "energy_after": 6.128991051322144
+        }
+      ],
+      "timestamp": "2026-02-05T17:17:25.224118"
+    },
+    {
+      "cycle": 17,
+      "allocations": {
+        "valuable": 14.021757776161133,
+        "non_valuable": 5.5393397322104
+      },
+      "decisions": [
+        {
+          "agent_id": 0,
+          "task_id": 4,
+          "decision": "ACCEPTED",
+          "task_value": 0.9221350234445425,
+          "energy_before": 29.96351575937104,
+          "energy_after": 15.94175798320991
+        },
+        {
+          "agent_id": 6,
+          "task_id": 16,
+          "decision": "ACCEPTED",
+          "task_value": 0.3138859853243959,
+          "energy_before": 6.128991051322144,
+          "energy_after": 0.5896513191117441
+        }
+      ],
+      "timestamp": "2026-02-05T17:17:25.224118"
+    },
+    {
+      "cycle": 18,
+      "allocations": {
+        "valuable": 0,
+        "non_valuable": 9.310574552602946
+      },
+      "decisions": [
+        {
+          "agent_id": 0,
+          "task_id": 5,
+          "decision": "REJECTED",
+          "reason": "low_efficiency",
+          "efficiency": 0.015352801234117324
+        }
+      ],
+      "timestamp": "2026-02-05T17:17:25.224118"
+    },
+    {
+      "cycle": 19,
+      "allocations": {
+        "valuable": 0,
+        "non_valuable": 8.822808607025129
+      },
+      "decisions": [
+        {
+          "agent_id": 0,
+          "task_id": 1,
+          "decision": "ACCEPTED",
+          "task_value": 0.019111408524628493,
+          "energy_before": 15.94175798320991,
+          "energy_after": 7.118949376184782
+        }
+      ],
+      "timestamp": "2026-02-05T17:17:25.224118"
+    },
+    {
+      "cycle": 20,
+      "allocations": {
+        "valuable": 0,
+        "non_valuable": 5.5393397322104
+      },
+      "decisions": [
+        {
+          "agent_id": 0,
+          "task_id": 16,
+          "decision": "REJECTED",
+          "reason": "low_efficiency",
+          "efficiency": 0.013138270951145399
+        }
+      ],
+      "timestamp": "2026-02-05T17:17:25.224118"
+    },
+    {
+      "cycle": 21,
+      "allocations": {
+        "valuable": 0,
+        "non_valuable": 7.00114132236784
+      },
+      "decisions": [
+        {
+          "agent_id": 0,
+          "task_id": 15,
+          "decision": "ACCEPTED",
+          "task_value": 0.0977500075963163,
+          "energy_before": 7.118949376184782,
+          "energy_after": 0.11780805381694215
+        }
+      ],
+      "timestamp": "2026-02-05T17:17:25.224118"
+    },
+    {
+      "cycle": 22,
+      "allocations": {
+        "valuable": 0,
+        "non_valuable": 0
+      },
+      "decisions": [],
+      "timestamp": "2026-02-05T17:17:25.224118"
+    },
+    {
+      "cycle": 23,
+      "allocations": {
+        "valuable": 0,
+        "non_valuable": 0
+      },
+      "decisions": [],
+      "timestamp": "2026-02-05T17:17:25.224118"
+    },
+    {
+      "cycle": 24,
+      "allocations": {
+        "valuable": 0,
+        "non_valuable": 0
+      },
+      "decisions": [],
+      "timestamp": "2026-02-05T17:17:25.224118"
+    },
+    {
+      "cycle": 25,
+      "allocations": {
+        "valuable": 0,
+        "non_valuable": 0
+      },
+      "decisions": [],
+      "timestamp": "2026-02-05T17:17:25.224118"
+    },
+    {
+      "cycle": 26,
+      "allocations": {
+        "valuable": 0,
+        "non_valuable": 0
+      },
+      "decisions": [],
+      "timestamp": "2026-02-05T17:17:25.224118"
+    },
+    {
+      "cycle": 27,
+      "allocations": {
+        "valuable": 0,
+        "non_valuable": 0
+      },
+      "decisions": [],
+      "timestamp": "2026-02-05T17:17:25.224118"
+    },
+    {
+      "cycle": 28,
+      "allocations": {
+        "valuable": 0,
+        "non_valuable": 0
+      },
+      "decisions": [],
+      "timestamp": "2026-02-05T17:17:25.224118"
+    },
+    {
+      "cycle": 29,
+      "allocations": {
+        "valuable": 0,
+        "non_valuable": 0
+      },
+      "decisions": [],
+      "timestamp": "2026-02-05T17:17:25.225121"
+    },
+    {
+      "cycle": 30,
+      "allocations": {
+        "valuable": 0,
+        "non_valuable": 0
+      },
+      "decisions": [],
+      "timestamp": "2026-02-05T17:17:25.225121"
+    },
+    {
+      "cycle": 31,
+      "allocations": {
+        "valuable": 0,
+        "non_valuable": 0
+      },
+      "decisions": [],
+      "timestamp": "2026-02-05T17:17:25.225121"
+    },
+    {
+      "cycle": 32,
+      "allocations": {
+        "valuable": 0,
+        "non_valuable": 0
+      },
+      "decisions": [],
+      "timestamp": "2026-02-05T17:17:25.225121"
+    },
+    {
+      "cycle": 33,
+      "allocations": {
+        "valuable": 0,
+        "non_valuable": 0
+      },
+      "decisions": [],
+      "timestamp": "2026-02-05T17:17:25.225121"
+    },
+    {
+      "cycle": 34,
+      "allocations": {
+        "valuable": 0,
+        "non_valuable": 0
+      },
+      "decisions": [],
+      "timestamp": "2026-02-05T17:17:25.225121"
+    },
+    {
+      "cycle": 35,
+      "allocations": {
+        "valuable": 0,
+        "non_valuable": 0
+      },
+      "decisions": [],
+      "timestamp": "2026-02-05T17:17:25.225121"
+    },
+    {
+      "cycle": 36,
+      "allocations": {
+        "valuable": 0,
+        "non_valuable": 0
+      },
+      "decisions": [],
+      "timestamp": "2026-02-05T17:17:25.225121"
+    },
+    {
+      "cycle": 37,
+      "allocations": {
+        "valuable": 0,
+        "non_valuable": 0
+      },
+      "decisions": [],
+      "timestamp": "2026-02-05T17:17:25.225121"
+    },
+    {
+      "cycle": 38,
+      "allocations": {
+        "valuable": 0,
+        "non_valuable": 0
+      },
+      "decisions": [],
+      "timestamp": "2026-02-05T17:17:25.225121"
+    },
+    {
+      "cycle": 39,
+      "allocations": {
+        "valuable": 0,
+        "non_valuable": 0
+      },
+      "decisions": [],
+      "timestamp": "2026-02-05T17:17:25.225121"
+    },
+    {
+      "cycle": 40,
+      "allocations": {
+        "valuable": 0,
+        "non_valuable": 0
+      },
+      "decisions": [],
+      "timestamp": "2026-02-05T17:17:25.225121"
+    },
+    {
+      "cycle": 41,
+      "allocations": {
+        "valuable": 0,
+        "non_valuable": 0
+      },
+      "decisions": [],
+      "timestamp": "2026-02-05T17:17:25.225121"
+    },
+    {
+      "cycle": 42,
+      "allocations": {
+        "valuable": 0,
+        "non_valuable": 0
+      },
+      "decisions": [],
+      "timestamp": "2026-02-05T17:17:25.225121"
+    },
+    {
+      "cycle": 43,
+      "allocations": {
+        "valuable": 0,
+        "non_valuable": 0
+      },
+      "decisions": [],
+      "timestamp": "2026-02-05T17:17:25.225121"
+    },
+    {
+      "cycle": 44,
+      "allocations": {
+        "valuable": 0,
+        "non_valuable": 0
+      },
+      "decisions": [],
+      "timestamp": "2026-02-05T17:17:25.225121"
+    },
+    {
+      "cycle": 45,
+      "allocations": {
+        "valuable": 0,
+        "non_valuable": 0
+      },
+      "decisions": [],
+      "timestamp": "2026-02-05T17:17:25.225121"
+    },
+    {
+      "cycle": 46,
+      "allocations": {
+        "valuable": 0,
+        "non_valuable": 0
+      },
+      "decisions": [],
+      "timestamp": "2026-02-05T17:17:25.225121"
+    },
+    {
+      "cycle": 47,
+      "allocations": {
+        "valuable": 0,
+        "non_valuable": 0
+      },
+      "decisions": [],
+      "timestamp": "2026-02-05T17:17:25.225121"
+    },
+    {
+      "cycle": 48,
+      "allocations": {
+        "valuable": 0,
+        "non_valuable": 0
+      },
+      "decisions": [],
+      "timestamp": "2026-02-05T17:17:25.225121"
+    },
+    {
+      "cycle": 49,
+      "allocations": {
+        "valuable": 0,
+        "non_valuable": 0
+      },
+      "decisions": [],
+      "timestamp": "2026-02-05T17:17:25.225121"
+    }
+  ],
+  "selection_preference": {
+    "history": [
+      {
+        "valuable_ratio": 0.6,
+        "non_valuable_ratio": 0.39999999999999997,
+        "rejection_rate": 0.25,
+        "preference_score": 0.2,
+        "cycle": 0
+      },
+      {
+        "valuable_ratio": 0.6,
+        "non_valuable_ratio": 0.4,
+        "rejection_rate": 0.20833333333333334,
+        "preference_score": 0.19999999999999996,
+        "cycle": 5
+      },
+      {
+        "valuable_ratio": 0.5999999999999999,
+        "non_valuable_ratio": 0.4,
+        "rejection_rate": 0.25,
+        "preference_score": 0.19999999999999984,
+        "cycle": 10
+      },
+      {
+        "valuable_ratio": 0.5999999999999999,
+        "non_valuable_ratio": 0.4000000000000001,
+        "rejection_rate": 0.2631578947368421,
+        "preference_score": 0.1999999999999998,
+        "cycle": 15
+      },
+      {
+        "valuable_ratio": 0.6000000000000001,
+        "non_valuable_ratio": 0.4,
+        "rejection_rate": 0.2644628099173554,
+        "preference_score": 0.20000000000000007,
+        "cycle": 20
+      },
+      {
+        "valuable_ratio": 0.6,
+        "non_valuable_ratio": 0.4000000000000001,
+        "rejection_rate": 0.26229508196721313,
+        "preference_score": 0.1999999999999999,
+        "cycle": 25
+      },
+      {
+        "valuable_ratio": 0.6,
+        "non_valuable_ratio": 0.4000000000000001,
+        "rejection_rate": 0.26229508196721313,
+        "preference_score": 0.1999999999999999,
+        "cycle": 30
+      },
+      {
+        "valuable_ratio": 0.6,
+        "non_valuable_ratio": 0.4000000000000001,
+        "rejection_rate": 0.26229508196721313,
+        "preference_score": 0.1999999999999999,
+        "cycle": 35
+      },
+      {
+        "valuable_ratio": 0.6,
+        "non_valuable_ratio": 0.4000000000000001,
+        "rejection_rate": 0.26229508196721313,
+        "preference_score": 0.1999999999999999,
+        "cycle": 40
+      },
+      {
+        "valuable_ratio": 0.6,
+        "non_valuable_ratio": 0.4000000000000001,
+        "rejection_rate": 0.26229508196721313,
+        "preference_score": 0.1999999999999999,
+        "cycle": 45
+      }
+    ],
+    "final_analysis": {
+      "stable": true,
+      "trend": "decreasing",
+      "avg_first_half": 0.19999999999999993,
+      "avg_second_half": 0.1999999999999999,
+      "conclusion": "出现稳定的选择偏好：系统倾向于有价值任务"
+    }
+  },
+  "key_findings": [
+    "系统有适度的拒绝行为（拒绝率: 26.23%）",
+    "出现稳定的选择偏好：系统倾向于有价值任务"
+  ]
+}

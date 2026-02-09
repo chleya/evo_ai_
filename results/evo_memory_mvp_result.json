@@ -1,0 +1,64 @@
+{
+  "test_info": {
+    "timestamp": "2026-02-05T19:57:27.915088",
+    "num_iterations": 100,
+    "warmup_patterns": 15
+  },
+  "metrics": {
+    "total_patterns": 30,
+    "reuse_rate": 0.34,
+    "new_strategy_rate": 0.66,
+    "reuse_success_rate": 0.7941176470588235,
+    "new_strategy_success_rate": 0.0,
+    "efficiency_improvement": 0,
+    "avg_confidence": 0.6688565533941295
+  },
+  "constraints": {
+    "pattern_count_ok": true,
+    "pattern_count": 30,
+    "reuse_success_rate_ok": true,
+    "reuse_success_rate": 0.7941176470588235,
+    "phase0_compatible": true
+  },
+  "detailed_stats": {
+    "total_decisions": 100,
+    "reuse_count": 34,
+    "exploration_count": 26,
+    "reuse_rate": 0.34,
+    "success_reuse": 27,
+    "failure_reuse": 7,
+    "success_rate_of_reuse": 0.7941176470588235,
+    "avg_confidence": 0.6688565533941295,
+    "weight_migrations": 0,
+    "storage_stats": {
+      "total_patterns": 30,
+      "max_patterns": 30,
+      "total_stored": 115,
+      "total_queries": 68,
+      "hit_rate": 1.0,
+      "hit_count": 68,
+      "miss_count": 0
+    },
+    "matcher_stats": {
+      "total_matches": 100,
+      "found_matches": 100,
+      "match_rate": 1.0,
+      "avg_similarity": 21.962787584779957,
+      "avg_confidence": 8.765169938775395,
+      "similarity_threshold": 0.6,
+      "min_success_rate": 0.3,
+      "feature_weights": {
+        "task_value": 0.3,
+        "energy_cost": 0.2,
+        "energy_level": 0.2,
+        "acceptance_rate": 0.15,
+        "rejection_rate": 0.15
+      }
+    },
+    "constraints": {
+      "max_patterns": 30,
+      "min_success_rate": 0.3,
+      "constraint_met": true
+    }
+  }
+}

@@ -1,0 +1,89 @@
+# Appendix B: Experiment Configuration
+# PTEAC Experimental Parameters and Settings
+# Generated: 2026-02-05
+
+## Core System Parameters
+parameter,category,value,description
+alpha,energy,2.0,Energy accumulation coefficient
+beta,energy,0.5,Energy consumption rate
+gamma,energy,0.1,Energy transfer efficiency
+delta,energy,0.2,Energy reserve ratio
+epsilon,energy,0.08,Energy decay rate
+
+## Agent Configuration
+parameter,category,Small,Medium,Large
+initial_agents,population,4,16,64
+max_agents,population,32,256,512
+reproduction_threshold,population,0.7,0.7,0.7
+death_threshold,population,0.3,0.3,0.3
+
+## Experiment Settings
+parameter,Small,Medium,Large
+duration_hours,24,24,48
+sampling_interval_minutes,10,10,5
+random_seed,42,42,42
+max_generations,100,100,200
+
+## Scenario Configurations
+scenario,parameter,value
+medium_test,request_rate,100 tasks/sec
+medium_test,duration_seconds,60
+medium_test,cache_size_mb,1000
+dfa,alpha,2.0,beta=0.5,gamma=0.1
+dfa,hidden_units,4 per layer
+dfa,learning_rate,0.01
+iot,n_sensors,10
+iot,task_rate,10 tasks/sec
+iot,duration_seconds,300
+video,fps,30
+video,duration_seconds,60
+video,bitrate,1000 kbps
+
+## Monitoring Parameters
+parameter,value,threshold,action
+survival_rate_min,0.3,0.3,Alert if <30% for 30min
+rejection_rate_max,0.8,0.8,Alert if >80% for 1hr
+gini_coefficient_max,0.7,0.7,Oligarchy detection
+energy_min,100,100,Low energy alert
+monitoring_interval,10,minutes,
+alert_cooldown,5,minutes,
+
+## Phase Transition Parameters
+phase,threshold,description
+initialization,0-0.1,Random agent placement
+exploration,0.1-0.3,Strategy diversification
+specialization,0.3-0.7,Role differentiation
+stabilization,0.7-1.0,Resource equilibrium
+
+## Evaluation Metrics
+metric,type,range,unit
+survival_rate,ratio,0-inf,ratio
+rejection_rate,ratio,0-1,percentage
+energy_completion,ratio,0-1,percentage
+population_growth,ratio,0-inf,x times
+gini_coefficient,inequality,0-1,index
+task_completion_rate,ratio,0-1,percentage
+
+## Software/Hardware
+component,version,specification
+python,3.10+,Language
+numpy,1.24+,Numerical computing
+pandas,2.0+,Data manipulation
+matplotlib,3.7+,Visualization
+os,Windows_NT,Platform
+cpu,x64,Architecture
+memory,8GB+,RAM
+
+## Random Seeds for Reproducibility
+experiment,seed
+Phase 1,42
+Phase 2,142
+Phase 2 Easy,242
+Phase 3 Cache,342
+Phase 3 IoT,442
+Phase 3 Video,542
+Small Test,642
+Medium Test,742
+Figure 1,842
+Figure 2,942
+Figure 3,1042

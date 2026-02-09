@@ -1,0 +1,21 @@
+{
+  "hours_elapsed": 0,
+  "timestamp": "2026-02-06T08:21:59.587606",
+  "metrics_history": {
+    "test_scenario": [
+      {
+        "timestamp": "2026-02-06T08:21:59.587606",
+        "survival_rate": 1.0,
+        "rejection_rate": 0.11,
+        "total_energy": 997.9810298079914,
+        "avg_cognitive_capacity": 0.6068731950577164,
+        "active_agents": 8,
+        "total_agents": 8,
+        "generation": 0,
+        "completed_tasks": 0,
+        "rejected_tasks": 0,
+        "gini_coefficient": 0.21000000000000002
+      }
+    ]
+  }
+}

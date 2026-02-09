@@ -1,0 +1,17 @@
+{
+  "history": [
+    {
+      "project": "Evo-Orchestrator",
+      "score": 0.62,
+      "pros": [
+        "自主演化智能"
+      ],
+      "cons": [],
+      "decision": "APPROVED",
+      "reason": "Positive alignment (60.0%) with mission: 自主演化智能实现",
+      "timestamp": "2026-02-05T21:09:21.202620",
+      "alignment_score": 0.6
+    }
+  ],
+  "last_updated": "2026-02-05T21:09:21.202620"
+}

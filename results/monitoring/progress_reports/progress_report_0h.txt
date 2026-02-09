@@ -1,0 +1,42 @@
+======================================================================
+PROGRESS REPORT - Hour 0
+Timestamp: 2026-02-05T18:41:08.594993
+======================================================================
+
+[MEDIUM_TEST]:
+   Survival Rate: 0.990
+   Rejection Rate: 0.133
+   Total Energy: 991.69
+   Active Agents: 16/16
+   Generation: 0
+   Gini Coefficient: 0.203
+
+   [TRENDS (since start)]:
+      Survival Rate: -0.007
+      Energy Change: -7.52
+
+[DFA]:
+   Survival Rate: 0.992
+   Rejection Rate: 0.112
+   Total Energy: 992.52
+   Active Agents: 8/8
+   Generation: 0
+   Gini Coefficient: 0.217
+
+   [TRENDS (since start)]:
+      Survival Rate: -0.007
+      Energy Change: -4.05
+
+[IOT]:
+   Survival Rate: 0.993
+   Rejection Rate: 0.113
+   Total Energy: 988.51
+   Active Agents: 8/8
+   Generation: 0
+   Gini Coefficient: 0.198
+
+   [TRENDS (since start)]:
+      Survival Rate: -0.002
+      Energy Change: -6.58
+
+======================================================================

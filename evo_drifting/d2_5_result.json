@@ -1,0 +1,20 @@
+{
+  "config": {
+    "evolution_rate": 0.1,
+    "max_iterations": 150,
+    "equilibrium_threshold": 0.01,
+    "drift_lr": 0.2
+  },
+  "num_runs": 10,
+  "equilibrium_rate": 0.0,
+  "first_equilibrium_iteration": null,
+  "avg_drift_final": 0.06157342080316488,
+  "post_equilibrium_break_rate": null,
+  "decision": "FAIL",
+  "step_comparison": {
+    "step1_final_drift": 0.1306,
+    "step2_final_drift": 0.0627,
+    "d2_5_final_drift": 0.06157342080316488
+  },
+  "timestamp": "2026-02-06T19:31:52.854843"
+}

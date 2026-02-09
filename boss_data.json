@@ -1,0 +1,51 @@
+{
+  "approved": 4,
+  "completed": 2,
+  "history": [
+    {
+      "project": "Evo-New-Feature",
+      "decision": "APPROVED",
+      "reason": "Auto-approved: Priority=high, Value=新功能价值",
+      "time": "2026-02-05T20:58:15.064337"
+    },
+    {
+      "project": "Evo-New-Feature",
+      "decision": "APPROVED",
+      "reason": "Auto-approved: Priority=high, Value=新功能价值",
+      "time": "2026-02-05T20:58:49.465432"
+    },
+    {
+      "project": "Evo-New-Feature",
+      "result": "Phase 1 完成",
+      "time": "2026-02-05T20:58:49.465432"
+    },
+    {
+      "project": "Evo-Orchestrator",
+      "decision": "APPROVED",
+      "reason": "Auto-approved: Priority=high, Value=Unified system integration",
+      "time": "2026-02-05T21:07:01.044162"
+    },
+    {
+      "project": "Evo-Orchestrator",
+      "result": "Phase 1 Complete - System Integration Demo",
+      "time": "2026-02-05T21:07:39.078838"
+    },
+    {
+      "project": "New-Test-Project",
+      "decision": "APPROVED",
+      "alignment": 0.9666666666666666,
+      "pros": [
+        "演化",
+        "智能",
+        "自主",
+        "闭环",
+        "优化",
+        "提升"
+      ],
+      "cons": [],
+      "reason": "Alignment (97%) with mission: 自主演化智能实现",
+      "time": "2026-02-05T21:09:58.605980"
+    }
+  ],
+  "last_updated": "2026-02-05T21:09:58.605980"
+}

@@ -1,0 +1,16 @@
+{
+  "batch_result": {
+    "total": 8,
+    "success": 5,
+    "success_rate": 0.625,
+    "recommendations": [],
+    "overall_success_rate": 0.625
+  },
+  "tracker_stats": {
+    "total": 8,
+    "success": 5,
+    "failure": 3,
+    "success_rate": 0.625
+  },
+  "timestamp": "2026-02-05T22:47:27.469726"
+}

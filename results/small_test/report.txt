@@ -1,0 +1,14 @@
+============================================================
+Stress Test Report: small_test
+Time: 2026-02-05T15:33:36.667781
+============================================================
+
+Initial State:
+  Survival Rate: 1.000
+  Active Agents: 4
+
+Final State:
+  Survival Rate: 4.000
+  Active Agents: 16
+  Total Energy: 26335.69
+  Rejection Rate: 25.0%

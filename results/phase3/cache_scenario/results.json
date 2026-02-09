@@ -1,0 +1,39 @@
+{
+  "config": {
+    "alpha": 2.0,
+    "beta": 0.5,
+    "gamma": 0.1,
+    "delta": 0.2,
+    "epsilon": 0.08,
+    "request_rate": 100,
+    "duration_seconds": 60,
+    "cache_size_mb": 1000,
+    "output_dir": "results/phase3"
+  },
+  "results": {
+    "total_tasks": 6001,
+    "rejected": 1108,
+    "executed": 1464,
+    "evolved": 3429,
+    "total_energy": 893.0151006794425,
+    "tasks_by_type": {
+      "hot_data": 1786,
+      "read": 1782,
+      "write": 1073,
+      "cold_data": 627,
+      "evict": 733
+    },
+    "decisions": {
+      "evolve": 3429,
+      "execute": 1464,
+      "reject": 1108
+    },
+    "cold_start_steps": 100,
+    "convergence_count": 0,
+    "completion_rate": 0.8153641059823363,
+    "rejection_rate": 0.18463589401766373,
+    "energy_per_task": 0.14881104827186178,
+    "duration": 0.03341937065124512
+  },
+  "timestamp": "2026-02-05T10:42:34.779275"
+}

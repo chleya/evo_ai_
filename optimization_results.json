@@ -1,0 +1,51 @@
+{
+  "optimization_results": {
+    "best_config": {
+      "exploration_rate": 0.15,
+      "retention_rate": 0.85,
+      "exploration_bonus": 0.05,
+      "random_selection_rate": 0.1
+    },
+    "best_success_rate": 0.2,
+    "all_results": [
+      {
+        "exploration_rate": 0.0,
+        "retention_rate": 0.8,
+        "success_rate": 0.12,
+        "improvement": -82.97872340425532
+      },
+      {
+        "exploration_rate": 0.1,
+        "retention_rate": 0.85,
+        "success_rate": 0.11,
+        "improvement": -84.39716312056737
+      },
+      {
+        "exploration_rate": 0.15,
+        "retention_rate": 0.85,
+        "success_rate": 0.2,
+        "improvement": -71.63120567375886
+      },
+      {
+        "exploration_rate": 0.2,
+        "retention_rate": 0.9,
+        "success_rate": 0.135,
+        "improvement": -80.85106382978722
+      },
+      {
+        "exploration_rate": 0.25,
+        "retention_rate": 0.9,
+        "success_rate": 0.035,
+        "improvement": -95.0354609929078
+      }
+    ]
+  },
+  "patch_code": "\n# ============================================================\n# Evo-Memory 探索率补丁代码\n# 应用于: F:\\skill\\evo-memory\\phase1\\pattern_library.py\n# ============================================================\n\nclass EnhancedPatternLibrary(PatternLibrary):\n    \"\"\"增强版模式库 - 带探索率支持\"\"\"\n    \n    def __init__(self, max_size: int = 50, retention_rate: float = 0.85):\n        super().__init__(max_size)\n        self.retention_rate = retention_rate  # 探索率相关：提高保留率\n        self.exploration_count = 0\n        self.total_patterns_ever = 0\n    \n    def add(self, pattern: EvoPattern) -> str:\n        \"\"\"添加模式 - 增强版\"\"\"\n        self.total_patterns_ever += 1\n        \n        # 动态保留策略：提高保留率以支持探索\n        if len(self.patterns) >= self.max_size:\n            sorted_patterns = sorted(\n                self.patterns.values(), \n                key=lambda p: p.fitness, \n                reverse=True\n            )\n            # 保留更多模式 (85% instead of 80%)\n            keep_count = int(self.max_size * self.retention_rate)\n            \n            # 保留高分模式 + 随机保留部分低分模式用于探索\n            for i, p in enumerate(sorted_patterns[keep_count:]):\n                # 10% 概率保留低分模式用于探索\n                if i < len(sorted_patterns) - keep_count and random.random() < 0.1:\n                    continue\n                del self.patterns[p.id]\n        \n        self.patterns[pattern.id] = pattern\n        \n        # 更新索引\n        if pattern.task_type not in self.index_by_task:\n            self.index_by_task[pattern.task_type] = []\n        if pattern.id not in self.index_by_task[pattern.task_type]:\n            self.index_by_task[pattern.task_type].append(pattern.id)\n        \n        return pattern.id\n\n\n# ============================================================\n# Evo-Memory 探索率补丁代码\n# 应用于: F:\\skill\\evo-memory\\phase2\\evo_network.py\n# ============================================================\n\nclass EnhancedEvoNetwork(EvoNetwork):\n    \"\"\"增强版演化网络 - 带探索率支持\"\"\"\n    \n    def __init__(self, max_cells: int = 10, exploration_rate: float = 0.1):\n        super().__init__(max_cells)\n        self.exploration_rate = exploration_rate  # 探索率\n        self.random_selection_rate = 0.1  # 随机选择率\n    \n    def collective_decision(self, task: Dict) -> Dict:\n        \"\"\"集体决策 - ε-greedy 策略\"\"\"\n        # ε-greedy: 有概率随机选择以支持探索\n        if not self.cells:\n            return {\"winner\": None, \"method\": \"no_cells\"}\n        \n        if random.random() < self.exploration_rate:\n            # 探索：随机选择\n            selected = random.choice(list(self.cells.values()))\n            return {\n                \"winner\": selected.id,\n                \"fitness\": selected.fitness,\n                \"method\": \"exploration_random\"\n            }\n        else:\n            # 利用：选择最高分\n            best = max(self.cells.values(), key=lambda c: c.fitness)\n            return {\n                \"winner\": best.id,\n                \"fitness\": best.fitness,\n                \"method\": \"exploitation_best\"\n            }\n",
+  "summary": {
+    "target_success_rate": 0.85,
+    "current_baseline": 0.705,
+    "required_improvement": "+20.6%",
+    "recommended_exploration_rate": 0.15,
+    "recommended_retention_rate": 0.85
+  }
+}

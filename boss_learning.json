@@ -1,0 +1,21 @@
+{
+  "approved": 2,
+  "rejected": 0,
+  "history": [
+    {
+      "project": "Evo-Loop",
+      "decision": "APPROVED",
+      "reason": "AUTO-APPROVED: Priority=high, Value=补齐执行闭环",
+      "time": "2026-02-05T20:51:43.468753",
+      "boss": "Auto-Approval Boss"
+    },
+    {
+      "project": "New Feature X",
+      "decision": "APPROVED",
+      "reason": "AUTO-APPROVED: Priority=medium, Value=新功能",
+      "time": "2026-02-05T20:51:43.468753",
+      "boss": "Auto-Approval Boss"
+    }
+  ],
+  "last_updated": "2026-02-05T20:51:43.468753"
+}

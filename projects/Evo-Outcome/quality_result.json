@@ -1,0 +1,32 @@
+{
+  "project": "Evo Ecosystem Quality Check",
+  "timestamp": "2026-02-06T06:05:09.358978",
+  "path": "projects\\Evo-Outcome\\evo_outcome.py",
+  "summary": {
+    "total_files": 1,
+    "syntax_valid_count": 1,
+    "average_score": 0.947,
+    "passing": true
+  },
+  "files": {
+    "evo_outcome.py": {
+      "syntax_valid": true,
+      "syntax_errors": [],
+      "issues_count": 7,
+      "quality_score": 0.947,
+      "critical_issues": 0
+    }
+  },
+  "issue_breakdown": {
+    "by_category": {
+      "type_hints": 6,
+      "edge_cases": 1
+    },
+    "by_severity": {
+      "ERROR": 0,
+      "WARNING": 0,
+      "INFO": 7
+    }
+  },
+  "quality_threshold": 0.8
+}

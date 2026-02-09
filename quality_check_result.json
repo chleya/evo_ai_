@@ -1,0 +1,68 @@
+{
+  "project": "Evo Ecosystem Quality Check",
+  "timestamp": "2026-02-06T05:58:26.534183",
+  "path": "evo_meta",
+  "summary": {
+    "total_files": 6,
+    "syntax_valid_count": 6,
+    "average_score": 0.82,
+    "passing": true
+  },
+  "files": {
+    "evo_meta\\advisor.py": {
+      "syntax_valid": true,
+      "syntax_errors": [],
+      "issues_count": 4,
+      "quality_score": 0.778,
+      "critical_issues": 0
+    },
+    "evo_meta\\analyzer.py": {
+      "syntax_valid": true,
+      "syntax_errors": [],
+      "issues_count": 4,
+      "quality_score": 0.765,
+      "critical_issues": 0
+    },
+    "evo_meta\\observer.py": {
+      "syntax_valid": true,
+      "syntax_errors": [],
+      "issues_count": 5,
+      "quality_score": 0.764,
+      "critical_issues": 0
+    },
+    "evo_meta\\reflection_engine.py": {
+      "syntax_valid": true,
+      "syntax_errors": [],
+      "issues_count": 6,
+      "quality_score": 0.891,
+      "critical_issues": 0
+    },
+    "evo_meta\\test_mvp.py": {
+      "syntax_valid": true,
+      "syntax_errors": [],
+      "issues_count": 6,
+      "quality_score": 0.845,
+      "critical_issues": 0
+    },
+    "evo_meta\\__init__.py": {
+      "syntax_valid": true,
+      "syntax_errors": [],
+      "issues_count": 0,
+      "quality_score": 0.875,
+      "critical_issues": 0
+    }
+  },
+  "issue_breakdown": {
+    "by_category": {
+      "type_hints": 15,
+      "edge_cases": 6,
+      "documentation": 4
+    },
+    "by_severity": {
+      "ERROR": 0,
+      "WARNING": 0,
+      "INFO": 25
+    }
+  },
+  "quality_threshold": 0.8
+}

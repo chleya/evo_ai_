@@ -1,0 +1,40 @@
+{
+  "task": "task_1770295961",
+  "result": {
+    "status": "completed",
+    "accuracy": 0.8999999999999999,
+    "completeness": 0.9,
+    "efficiency": 0.8,
+    "iterations": 2
+  },
+  "validation": {
+    "passed": true,
+    "checks": {
+      "accuracy": {
+        "actual": 0.8999999999999999,
+        "expected": 0.85,
+        "passed": true
+      },
+      "completeness": {
+        "actual": 0.9,
+        "expected": 0.9,
+        "passed": true
+      }
+    },
+    "score": 1.0,
+    "issues": []
+  },
+  "diagnosis": {
+    "task_id": "task_1770295961",
+    "root_cause": "none",
+    "suggestion": "Continue as normal",
+    "severity": "low"
+  },
+  "dashboard": {
+    "tasks_completed": 1,
+    "tasks_failed": 1,
+    "avg_score": 0.5,
+    "iterations": 2,
+    "success_rate": 0.5
+  }
+}

@@ -1,0 +1,1426 @@
+{
+  "experiment_info": {
+    "phase": "Phase 3",
+    "timestamp": "2026-02-05T20:36:14.037646",
+    "max_generations": 50,
+    "actual_generations": 51,
+    "population_size": 20,
+    "converged": false,
+    "elapsed_time": 0.06546664237976074
+  },
+  "summary": {
+    "final_avg_fitness": 0.49945462625777604,
+    "final_max_fitness": 0.5994216588897765,
+    "best_individual": {
+      "individual_id": 1005,
+      "genome": {
+        "energy_efficiency_threshold": 0.16543862939593026,
+        "value_threshold": 0.30618024031022806,
+        "stable_preference_threshold": 0.07298130052896565,
+        "risk_preference": 0.0,
+        "exploration_rate": 0.18599625927698044
+      },
+      "fitness": 0.5994216588897765,
+      "generation_created": 51
+    },
+    "total_improvement": 0.18822594137044846,
+    "improvement_rate": "60.48%"
+  },
+  "fitness_trend": {
+    "generations": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50
+    ],
+    "avg_fitness": [
+      0.3112286848873276,
+      0.3204977165678311,
+      0.35157059518159545,
+      0.36716773624959353,
+      0.3773227038194088,
+      0.3980716541850356,
+      0.3917850083112426,
+      0.3785479171834372,
+      0.3942107061010674,
+      0.4067039242316744,
+      0.40155489483394435,
+      0.41241254783903725,
+      0.39435961637551664,
+      0.38432688232362927,
+      0.3932922161181477,
+      0.4072966612208958,
+      0.37087172345376795,
+      0.38929304219884914,
+      0.4040170897013605,
+      0.39702958085486983,
+      0.3947672198188011,
+      0.3964300382966296,
+      0.3971055612884178,
+      0.41559181955778546,
+      0.4007225712679905,
+      0.4082024717124054,
+      0.4657282628922333,
+      0.4471753277074568,
+      0.4234806643540172,
+      0.4587961546203423,
+      0.42933124053029026,
+      0.4514753435904224,
+      0.4800318291375736,
+      0.4643523882873444,
+      0.4608742048941901,
+      0.4758542515827713,
+      0.466291540837724,
+      0.46091076942044445,
+      0.4693130581854834,
+      0.47511850856998833,
+      0.45654865044474197,
+      0.46832036841905134,
+      0.47926915689217986,
+      0.46465154741498765,
+      0.4801124462937069,
+      0.4870969465765879,
+      0.49202614025482083,
+      0.5146688976694341,
+      0.4865703505442067,
+      0.49298260494628604,
+      0.49945462625777604
+    ],
+    "max_fitness": [
+      0.4888876541258145,
+      0.47175929180087683,
+      0.4480813684310671,
+      0.4920073988302186,
+      0.45097702086221647,
+      0.5025123067881174,
+      0.48287973873666856,
+      0.4681687804092756,
+      0.5123935348305281,
+      0.5748513120610859,
+      0.495677229155743,
+      0.532595970378346,
+      0.4959970359663548,
+      0.47455446083966274,
+      0.5637331852270244,
+      0.5239783052157709,
+      0.4818065124440053,
+      0.5186286237027077,
+      0.507896218247837,
+      0.5237195178130591,
+      0.5164064886591644,
+      0.48765082729732856,
+      0.47454359982986555,
+      0.5142645442685857,
+      0.4976087019301189,
+      0.5142975601477099,
+      0.561194085434825,
+      0.5928255248410053,
+      0.4736426248538712,
+      0.5916508633789204,
+      0.5528851428106405,
+      0.5340578223768335,
+      0.545929538932253,
+      0.582794959212177,
+      0.5389328013843276,
+      0.5799245464043867,
+      0.5822068579039151,
+      0.5510822793382492,
+      0.5723035997046619,
+      0.558766679304324,
+      0.5262016398383673,
+      0.5543485519343256,
+      0.6160934478199129,
+      0.5922410298013014,
+      0.5595483488642644,
+      0.6379252562489319,
+      0.5613378621635455,
+      0.5886643844898326,
+      0.6606749415016293,
+      0.6051533875593984,
+      0.5994216588897765
+    ],
+    "min_fitness": [
+      0.13980116492773273,
+      0.1690886034450049,
+      0.24530079956917153,
+      0.2453131086590464,
+      0.28009059262839586,
+      0.3030597863000725,
+      0.20905739626012804,
+      0.25444537111400983,
+      0.26220078875576047,
+      0.29417787275642127,
+      0.29092956187769803,
+      0.2746847931747922,
+      0.3273502639225125,
+      0.29139249969469977,
+      0.26878245123310146,
+      0.2007590640397539,
+      0.18905348365038108,
+      0.30832290222633546,
+      0.3181532264065279,
+      0.31148020595045806,
+      0.2610370587091704,
+      0.31645159390658884,
+      0.2774470610452679,
+      0.2852961846317931,
+      0.28352036168961997,
+      0.27444179389201545,
+      0.3140619465816172,
+      0.35101516319623854,
+      0.33290304355565276,
+      0.3895157856573267,
+      0.3046204197583579,
+      0.3631233835963413,
+      0.37846529710020094,
+      0.381544883140127,
+      0.37858872345210337,
+      0.3944585804811507,
+      0.3306696065896096,
+      0.38798236791212715,
+      0.37488483797222855,
+      0.37019676556739683,
+      0.360357222258887,
+      0.3755070552452791,
+      0.32554192737711074,
+      0.3385844793665502,
+      0.3992326100919583,
+      0.3814451427188532,
+      0.4009811356419332,
+      0.42725552138747,
+      0.37927637020889826,
+      0.3836877403544581,
+      0.43811481567590577
+    ]
+  },
+  "generation_results": [
+    {
+      "generation": 0,
+      "population_size": 20,
+      "avg_fitness": 0.3112286848873276,
+      "max_fitness": 0.4888876541258145,
+      "min_fitness": 0.13980116492773273,
+      "std_fitness": 0.10074170336922816,
+      "best_individual": {
+        "individual_id": 14,
+        "genome": {
+          "energy_efficiency_threshold": 0.15294729279713853,
+          "value_threshold": 0.34351616068107144,
+          "stable_preference_threshold": 0.07894527007927003,
+          "risk_preference": 0.12555807483598214,
+          "exploration_rate": 0.012195054813392414
+        },
+        "fitness": 0.4888876541258145,
+        "generation_created": 0
+      },
+      "selection_strategy": "ElitismSelection",
+      "mutation_rate": 0.1,
+      "elapsed_time": 1770294973.9731796
+    },
+    {
+      "generation": 1,
+      "population_size": 20,
+      "avg_fitness": 0.3204977165678311,
+      "max_fitness": 0.47175929180087683,
+      "min_fitness": 0.1690886034450049,
+      "std_fitness": 0.07479825563308203,
+      "best_individual": {
+        "individual_id": 30,
+        "genome": {
+          "energy_efficiency_threshold": 0.14342590721882803,
+          "value_threshold": 0.34351616068107144,
+          "stable_preference_threshold": 0.07894527007927003,
+          "risk_preference": 0.12555807483598214,
+          "exploration_rate": 0.06002973301050252
+        },
+        "fitness": 0.47175929180087683,
+        "generation_created": 2
+      },
+      "selection_strategy": "ElitismSelection",
+      "mutation_rate": 0.1,
+      "elapsed_time": 1770294973.9741795
+    },
+    {
+      "generation": 2,
+      "population_size": 20,
+      "avg_fitness": 0.35157059518159545,
+      "max_fitness": 0.4480813684310671,
+      "min_fitness": 0.24530079956917153,
+      "std_fitness": 0.05941353983100626,
+      "best_individual": {
+        "individual_id": 41,
+        "genome": {
+          "energy_efficiency_threshold": 0.15294729279713853,
+          "value_threshold": 0.34351616068107144,
+          "stable_preference_threshold": 0.07894527007927003,
+          "risk_preference": 0.12555807483598214,
+          "exploration_rate": 0.012195054813392414
+        },
+        "fitness": 0.4480813684310671,
+        "generation_created": 3
+      },
+      "selection_strategy": "ElitismSelection",
+      "mutation_rate": 0.1,
+      "elapsed_time": 1770294973.9761808
+    },
+    {
+      "generation": 3,
+      "population_size": 20,
+      "avg_fitness": 0.36716773624959353,
+      "max_fitness": 0.4920073988302186,
+      "min_fitness": 0.2453131086590464,
+      "std_fitness": 0.05831883217790875,
+      "best_individual": {
+        "individual_id": 60,
+        "genome": {
+          "energy_efficiency_threshold": 0.15294729279713853,
+          "value_threshold": 0.34351616068107144,
+          "stable_preference_threshold": 0.07894527007927003,
+          "risk_preference": 0.12555807483598214,
+          "exploration_rate": 0.012195054813392414
+        },
+        "fitness": 0.4920073988302186,
+        "generation_created": 4
+      },
+      "selection_strategy": "ElitismSelection",
+      "mutation_rate": 0.1,
+      "elapsed_time": 1770294973.9771814
+    },
+    {
+      "generation": 4,
+      "population_size": 20,
+      "avg_fitness": 0.3773227038194088,
+      "max_fitness": 0.45097702086221647,
+      "min_fitness": 0.28009059262839586,
+      "std_fitness": 0.04817395456408758,
+      "best_individual": {
+        "individual_id": 89,
+        "genome": {
+          "energy_efficiency_threshold": 0.15294729279713853,
+          "value_threshold": 0.34351616068107144,
+          "stable_preference_threshold": 0.0906875285122426,
+          "risk_preference": 0.12555807483598214,
+          "exploration_rate": 0.012195054813392414
+        },
+        "fitness": 0.45097702086221647,
+        "generation_created": 5
+      },
+      "selection_strategy": "ElitismSelection",
+      "mutation_rate": 0.1,
+      "elapsed_time": 1770294973.9781804
+    },
+    {
+      "generation": 5,
+      "population_size": 20,
+      "avg_fitness": 0.3980716541850356,
+      "max_fitness": 0.5025123067881174,
+      "min_fitness": 0.3030597863000725,
+      "std_fitness": 0.05826594389830388,
+      "best_individual": {
+        "individual_id": 119,
+        "genome": {
+          "energy_efficiency_threshold": 0.13991206789934657,
+          "value_threshold": 0.34351616068107144,
+          "stable_preference_threshold": 0.08177299394797923,
+          "risk_preference": 0.12555807483598214,
+          "exploration_rate": 0.0
+        },
+        "fitness": 0.5025123067881174,
+        "generation_created": 6
+      },
+      "selection_strategy": "ElitismSelection",
+      "mutation_rate": 0.1,
+      "elapsed_time": 1770294973.98018
+    },
+    {
+      "generation": 6,
+      "population_size": 20,
+      "avg_fitness": 0.3917850083112426,
+      "max_fitness": 0.48287973873666856,
+      "min_fitness": 0.20905739626012804,
+      "std_fitness": 0.06998263254001219,
+      "best_individual": {
+        "individual_id": 134,
+        "genome": {
+          "energy_efficiency_threshold": 0.1797616555326859,
+          "value_threshold": 0.34351616068107144,
+          "stable_preference_threshold": 0.08177299394797923,
+          "risk_preference": 0.12555807483598214,
+          "exploration_rate": 0.0
+        },
+        "fitness": 0.48287973873666856,
+        "generation_created": 7
+      },
+      "selection_strategy": "ElitismSelection",
+      "mutation_rate": 0.1,
+      "elapsed_time": 1770294973.9811785
+    },
+    {
+      "generation": 7,
+      "population_size": 20,
+      "avg_fitness": 0.3785479171834372,
+      "max_fitness": 0.4681687804092756,
+      "min_fitness": 0.25444537111400983,
+      "std_fitness": 0.057727417956408,
+      "best_individual": {
+        "individual_id": 146,
+        "genome": {
+          "energy_efficiency_threshold": 0.13991206789934657,
+          "value_threshold": 0.34351616068107144,
+          "stable_preference_threshold": 0.06641676306756872,
+          "risk_preference": 0.12555807483598214,
+          "exploration_rate": 0.0
+        },
+        "fitness": 0.4681687804092756,
+        "generation_created": 8
+      },
+      "selection_strategy": "ElitismSelection",
+      "mutation_rate": 0.1,
+      "elapsed_time": 1770294973.9821784
+    },
+    {
+      "generation": 8,
+      "population_size": 20,
+      "avg_fitness": 0.3942107061010674,
+      "max_fitness": 0.5123935348305281,
+      "min_fitness": 0.26220078875576047,
+      "std_fitness": 0.057689603489908786,
+      "best_individual": {
+        "individual_id": 176,
+        "genome": {
+          "energy_efficiency_threshold": 0.14907410716461966,
+          "value_threshold": 0.34351616068107144,
+          "stable_preference_threshold": 0.08177299394797923,
+          "risk_preference": 0.12555807483598214,
+          "exploration_rate": 0.0
+        },
+        "fitness": 0.5123935348305281,
+        "generation_created": 9
+      },
+      "selection_strategy": "ElitismSelection",
+      "mutation_rate": 0.1,
+      "elapsed_time": 1770294973.9831789
+    },
+    {
+      "generation": 9,
+      "population_size": 20,
+      "avg_fitness": 0.4067039242316744,
+      "max_fitness": 0.5748513120610859,
+      "min_fitness": 0.29417787275642127,
+      "std_fitness": 0.05989619101509032,
+      "best_individual": {
+        "individual_id": 183,
+        "genome": {
+          "energy_efficiency_threshold": 0.13991206789934657,
+          "value_threshold": 0.34351616068107144,
+          "stable_preference_threshold": 0.08177299394797923,
+          "risk_preference": 0.06991951861737766,
+          "exploration_rate": 0.05881129025888626
+        },
+        "fitness": 0.5748513120610859,
+        "generation_created": 10
+      },
+      "selection_strategy": "ElitismSelection",
+      "mutation_rate": 0.1,
+      "elapsed_time": 1770294973.9841788
+    },
+    {
+      "generation": 10,
+      "population_size": 20,
+      "avg_fitness": 0.40155489483394435,
+      "max_fitness": 0.495677229155743,
+      "min_fitness": 0.29092956187769803,
+      "std_fitness": 0.059139077629842225,
+      "best_individual": {
+        "individual_id": 210,
+        "genome": {
+          "energy_efficiency_threshold": 0.16543862939593026,
+          "value_threshold": 0.34351616068107144,
+          "stable_preference_threshold": 0.08177299394797923,
+          "risk_preference": 0.06991951861737766,
+          "exploration_rate": 0.05881129025888626
+        },
+        "fitness": 0.495677229155743,
+        "generation_created": 11
+      },
+      "selection_strategy": "ElitismSelection",
+      "mutation_rate": 0.1,
+      "elapsed_time": 1770294973.9861784
+    },
+    {
+      "generation": 11,
+      "population_size": 20,
+      "avg_fitness": 0.41241254783903725,
+      "max_fitness": 0.532595970378346,
+      "min_fitness": 0.2746847931747922,
+      "std_fitness": 0.05298348548800034,
+      "best_individual": {
+        "individual_id": 225,
+        "genome": {
+          "energy_efficiency_threshold": 0.16543862939593026,
+          "value_threshold": 0.3420971593096432,
+          "stable_preference_threshold": 0.08177299394797923,
+          "risk_preference": 0.13126620338419168,
+          "exploration_rate": 0.10002978477489952
+        },
+        "fitness": 0.532595970378346,
+        "generation_created": 12
+      },
+      "selection_strategy": "ElitismSelection",
+      "mutation_rate": 0.1,
+      "elapsed_time": 1770294973.9871788
+    },
+    {
+      "generation": 12,
+      "population_size": 20,
+      "avg_fitness": 0.39435961637551664,
+      "max_fitness": 0.4959970359663548,
+      "min_fitness": 0.3273502639225125,
+      "std_fitness": 0.04282782784468988,
+      "best_individual": {
+        "individual_id": 249,
+        "genome": {
+          "energy_efficiency_threshold": 0.16543862939593026,
+          "value_threshold": 0.3420971593096432,
+          "stable_preference_threshold": 0.09855074605408215,
+          "risk_preference": 0.13126620338419168,
+          "exploration_rate": 0.10002978477489952
+        },
+        "fitness": 0.4959970359663548,
+        "generation_created": 13
+      },
+      "selection_strategy": "ElitismSelection",
+      "mutation_rate": 0.1,
+      "elapsed_time": 1770294973.9881794
+    },
+    {
+      "generation": 13,
+      "population_size": 20,
+      "avg_fitness": 0.38432688232362927,
+      "max_fitness": 0.47455446083966274,
+      "min_fitness": 0.29139249969469977,
+      "std_fitness": 0.045224181224047914,
+      "best_individual": {
+        "individual_id": 267,
+        "genome": {
+          "energy_efficiency_threshold": 0.16543862939593026,
+          "value_threshold": 0.35412355877780255,
+          "stable_preference_threshold": 0.08177299394797923,
+          "risk_preference": 0.12555807483598214,
+          "exploration_rate": 0.012129229235394223
+        },
+        "fitness": 0.47455446083966274,
+        "generation_created": 14
+      },
+      "selection_strategy": "ElitismSelection",
+      "mutation_rate": 0.1,
+      "elapsed_time": 1770294973.9901798
+    },
+    {
+      "generation": 14,
+      "population_size": 20,
+      "avg_fitness": 0.3932922161181477,
+      "max_fitness": 0.5637331852270244,
+      "min_fitness": 0.26878245123310146,
+      "std_fitness": 0.06757517531491297,
+      "best_individual": {
+        "individual_id": 293,
+        "genome": {
+          "energy_efficiency_threshold": 0.16543862939593026,
+          "value_threshold": 0.35412355877780255,
+          "stable_preference_threshold": 0.08177299394797923,
+          "risk_preference": 0.12555807483598214,
+          "exploration_rate": 0.05881129025888626
+        },
+        "fitness": 0.5637331852270244,
+        "generation_created": 15
+      },
+      "selection_strategy": "ElitismSelection",
+      "mutation_rate": 0.1,
+      "elapsed_time": 1770294973.991181
+    },
+    {
+      "generation": 15,
+      "population_size": 20,
+      "avg_fitness": 0.4072966612208958,
+      "max_fitness": 0.5239783052157709,
+      "min_fitness": 0.2007590640397539,
+      "std_fitness": 0.07335749564340843,
+      "best_individual": {
+        "individual_id": 311,
+        "genome": {
+          "energy_efficiency_threshold": 0.16543862939593026,
+          "value_threshold": 0.35412355877780255,
+          "stable_preference_threshold": 0.08177299394797923,
+          "risk_preference": 0.12555807483598214,
+          "exploration_rate": 0.012129229235394223
+        },
+        "fitness": 0.5239783052157709,
+        "generation_created": 16
+      },
+      "selection_strategy": "ElitismSelection",
+      "mutation_rate": 0.1,
+      "elapsed_time": 1770294973.9931808
+    },
+    {
+      "generation": 16,
+      "population_size": 20,
+      "avg_fitness": 0.37087172345376795,
+      "max_fitness": 0.4818065124440053,
+      "min_fitness": 0.18905348365038108,
+      "std_fitness": 0.06352709154068244,
+      "best_individual": {
+        "individual_id": 338,
+        "genome": {
+          "energy_efficiency_threshold": 0.16543862939593026,
+          "value_threshold": 0.3393371860415363,
+          "stable_preference_threshold": 0.08177299394797923,
+          "risk_preference": 0.12555807483598214,
+          "exploration_rate": 0.11301357831903332
+        },
+        "fitness": 0.4818065124440053,
+        "generation_created": 17
+      },
+      "selection_strategy": "ElitismSelection",
+      "mutation_rate": 0.1,
+      "elapsed_time": 1770294973.9941788
+    },
+    {
+      "generation": 17,
+      "population_size": 20,
+      "avg_fitness": 0.38929304219884914,
+      "max_fitness": 0.5186286237027077,
+      "min_fitness": 0.30832290222633546,
+      "std_fitness": 0.05441700985039142,
+      "best_individual": {
+        "individual_id": 359,
+        "genome": {
+          "energy_efficiency_threshold": 0.16543862939593026,
+          "value_threshold": 0.3393371860415363,
+          "stable_preference_threshold": 0.08177299394797923,
+          "risk_preference": 0.12555807483598214,
+          "exploration_rate": 0.11301357831903332
+        },
+        "fitness": 0.5186286237027077,
+        "generation_created": 18
+      },
+      "selection_strategy": "ElitismSelection",
+      "mutation_rate": 0.1,
+      "elapsed_time": 1770294973.99518
+    },
+    {
+      "generation": 18,
+      "population_size": 20,
+      "avg_fitness": 0.4040170897013605,
+      "max_fitness": 0.507896218247837,
+      "min_fitness": 0.3181532264065279,
+      "std_fitness": 0.05710060087306223,
+      "best_individual": {
+        "individual_id": 370,
+        "genome": {
+          "energy_efficiency_threshold": 0.16543862939593026,
+          "value_threshold": 0.3393371860415363,
+          "stable_preference_threshold": 0.08177299394797923,
+          "risk_preference": 0.12555807483598214,
+          "exploration_rate": 0.11301357831903332
+        },
+        "fitness": 0.507896218247837,
+        "generation_created": 19
+      },
+      "selection_strategy": "ElitismSelection",
+      "mutation_rate": 0.1,
+      "elapsed_time": 1770294973.9971807
+    },
+    {
+      "generation": 19,
+      "population_size": 20,
+      "avg_fitness": 0.39702958085486983,
+      "max_fitness": 0.5237195178130591,
+      "min_fitness": 0.31148020595045806,
+      "std_fitness": 0.05697787418145656,
+      "best_individual": {
+        "individual_id": 382,
+        "genome": {
+          "energy_efficiency_threshold": 0.16543862939593026,
+          "value_threshold": 0.3369447392706325,
+          "stable_preference_threshold": 0.08177299394797923,
+          "risk_preference": 0.12555807483598214,
+          "exploration_rate": 0.05584048092778207
+        },
+        "fitness": 0.5237195178130591,
+        "generation_created": 20
+      },
+      "selection_strategy": "ElitismSelection",
+      "mutation_rate": 0.1,
+      "elapsed_time": 1770294973.9981794
+    },
+    {
+      "generation": 20,
+      "population_size": 20,
+      "avg_fitness": 0.3947672198188011,
+      "max_fitness": 0.5164064886591644,
+      "min_fitness": 0.2610370587091704,
+      "std_fitness": 0.06233831510203788,
+      "best_individual": {
+        "individual_id": 415,
+        "genome": {
+          "energy_efficiency_threshold": 0.16543862939593026,
+          "value_threshold": 0.3369447392706325,
+          "stable_preference_threshold": 0.08177299394797923,
+          "risk_preference": 0.12555807483598214,
+          "exploration_rate": 0.05584048092778207
+        },
+        "fitness": 0.5164064886591644,
+        "generation_created": 21
+      },
+      "selection_strategy": "ElitismSelection",
+      "mutation_rate": 0.1,
+      "elapsed_time": 1770294973.9991791
+    },
+    {
+      "generation": 21,
+      "population_size": 20,
+      "avg_fitness": 0.3964300382966296,
+      "max_fitness": 0.48765082729732856,
+      "min_fitness": 0.31645159390658884,
+      "std_fitness": 0.04693967214991815,
+      "best_individual": {
+        "individual_id": 433,
+        "genome": {
+          "energy_efficiency_threshold": 0.16543862939593026,
+          "value_threshold": 0.3369447392706325,
+          "stable_preference_threshold": 0.08177299394797923,
+          "risk_preference": 0.12555807483598214,
+          "exploration_rate": 0.08854190136665421
+        },
+        "fitness": 0.48765082729732856,
+        "generation_created": 22
+      },
+      "selection_strategy": "ElitismSelection",
+      "mutation_rate": 0.1,
+      "elapsed_time": 1770294974.0001793
+    },
+    {
+      "generation": 22,
+      "population_size": 20,
+      "avg_fitness": 0.3971055612884178,
+      "max_fitness": 0.47454359982986555,
+      "min_fitness": 0.2774470610452679,
+      "std_fitness": 0.05444136964228646,
+      "best_individual": {
+        "individual_id": 441,
+        "genome": {
+          "energy_efficiency_threshold": 0.16543862939593026,
+          "value_threshold": 0.3369447392706325,
+          "stable_preference_threshold": 0.08177299394797923,
+          "risk_preference": 0.12555807483598214,
+          "exploration_rate": 0.05584048092778207
+        },
+        "fitness": 0.47454359982986555,
+        "generation_created": 23
+      },
+      "selection_strategy": "ElitismSelection",
+      "mutation_rate": 0.1,
+      "elapsed_time": 1770294974.0021796
+    },
+    {
+      "generation": 23,
+      "population_size": 20,
+      "avg_fitness": 0.41559181955778546,
+      "max_fitness": 0.5142645442685857,
+      "min_fitness": 0.2852961846317931,
+      "std_fitness": 0.06235106779044969,
+      "best_individual": {
+        "individual_id": 465,
+        "genome": {
+          "energy_efficiency_threshold": 0.16543862939593026,
+          "value_threshold": 0.32997205498978216,
+          "stable_preference_threshold": 0.06304252104848206,
+          "risk_preference": 0.12555807483598214,
+          "exploration_rate": 0.08854190136665421
+        },
+        "fitness": 0.5142645442685857,
+        "generation_created": 24
+      },
+      "selection_strategy": "ElitismSelection",
+      "mutation_rate": 0.1,
+      "elapsed_time": 1770294974.0031788
+    },
+    {
+      "generation": 24,
+      "population_size": 20,
+      "avg_fitness": 0.4007225712679905,
+      "max_fitness": 0.4976087019301189,
+      "min_fitness": 0.28352036168961997,
+      "std_fitness": 0.057791790897357906,
+      "best_individual": {
+        "individual_id": 490,
+        "genome": {
+          "energy_efficiency_threshold": 0.16543862939593026,
+          "value_threshold": 0.3369447392706325,
+          "stable_preference_threshold": 0.08177299394797923,
+          "risk_preference": 0.12555807483598214,
+          "exploration_rate": 0.05584048092778207
+        },
+        "fitness": 0.4976087019301189,
+        "generation_created": 25
+      },
+      "selection_strategy": "ElitismSelection",
+      "mutation_rate": 0.1,
+      "elapsed_time": 1770294974.0041797
+    },
+    {
+      "generation": 25,
+      "population_size": 20,
+      "avg_fitness": 0.4082024717124054,
+      "max_fitness": 0.5142975601477099,
+      "min_fitness": 0.27444179389201545,
+      "std_fitness": 0.06300900349713157,
+      "best_individual": {
+        "individual_id": 513,
+        "genome": {
+          "energy_efficiency_threshold": 0.16543862939593026,
+          "value_threshold": 0.3369447392706325,
+          "stable_preference_threshold": 0.08177299394797923,
+          "risk_preference": 0.026007609947606203,
+          "exploration_rate": 0.09231190364729003
+        },
+        "fitness": 0.5142975601477099,
+        "generation_created": 26
+      },
+      "selection_strategy": "ElitismSelection",
+      "mutation_rate": 0.1,
+      "elapsed_time": 1770294974.00518
+    },
+    {
+      "generation": 26,
+      "population_size": 20,
+      "avg_fitness": 0.4657282628922333,
+      "max_fitness": 0.561194085434825,
+      "min_fitness": 0.3140619465816172,
+      "std_fitness": 0.06508741786939275,
+      "best_individual": {
+        "individual_id": 524,
+        "genome": {
+          "energy_efficiency_threshold": 0.16543862939593026,
+          "value_threshold": 0.37177519149282245,
+          "stable_preference_threshold": 0.08177299394797923,
+          "risk_preference": 0.026007609947606203,
+          "exploration_rate": 0.09231190364729003
+        },
+        "fitness": 0.561194085434825,
+        "generation_created": 27
+      },
+      "selection_strategy": "ElitismSelection",
+      "mutation_rate": 0.1,
+      "elapsed_time": 1770294974.0061786
+    },
+    {
+      "generation": 27,
+      "population_size": 20,
+      "avg_fitness": 0.4471753277074568,
+      "max_fitness": 0.5928255248410053,
+      "min_fitness": 0.35101516319623854,
+      "std_fitness": 0.07122543486527998,
+      "best_individual": {
+        "individual_id": 545,
+        "genome": {
+          "energy_efficiency_threshold": 0.150516738354935,
+          "value_threshold": 0.37177519149282245,
+          "stable_preference_threshold": 0.08177299394797923,
+          "risk_preference": 0.026007609947606203,
+          "exploration_rate": 0.15279993510637932
+        },
+        "fitness": 0.5928255248410053,
+        "generation_created": 28
+      },
+      "selection_strategy": "ElitismSelection",
+      "mutation_rate": 0.1,
+      "elapsed_time": 1770294974.008178
+    },
+    {
+      "generation": 28,
+      "population_size": 20,
+      "avg_fitness": 0.4234806643540172,
+      "max_fitness": 0.4736426248538712,
+      "min_fitness": 0.33290304355565276,
+      "std_fitness": 0.03894814325645689,
+      "best_individual": {
+        "individual_id": 566,
+        "genome": {
+          "energy_efficiency_threshold": 0.16543862939593026,
+          "value_threshold": 0.3369447392706325,
+          "stable_preference_threshold": 0.08177299394797923,
+          "risk_preference": 0.026007609947606203,
+          "exploration_rate": 0.09231190364729003
+        },
+        "fitness": 0.4736426248538712,
+        "generation_created": 29
+      },
+      "selection_strategy": "ElitismSelection",
+      "mutation_rate": 0.1,
+      "elapsed_time": 1770294974.0091796
+    },
+    {
+      "generation": 29,
+      "population_size": 20,
+      "avg_fitness": 0.4587961546203423,
+      "max_fitness": 0.5916508633789204,
+      "min_fitness": 0.3895157856573267,
+      "std_fitness": 0.0505293142286251,
+      "best_individual": {
+        "individual_id": 587,
+        "genome": {
+          "energy_efficiency_threshold": 0.16543862939593026,
+          "value_threshold": 0.3369447392706325,
+          "stable_preference_threshold": 0.0896312811202652,
+          "risk_preference": 0.026007609947606203,
+          "exploration_rate": 0.09231190364729003
+        },
+        "fitness": 0.5916508633789204,
+        "generation_created": 30
+      },
+      "selection_strategy": "ElitismSelection",
+      "mutation_rate": 0.1,
+      "elapsed_time": 1770294974.0101802
+    },
+    {
+      "generation": 30,
+      "population_size": 20,
+      "avg_fitness": 0.42933124053029026,
+      "max_fitness": 0.5528851428106405,
+      "min_fitness": 0.3046204197583579,
+      "std_fitness": 0.06191266757957684,
+      "best_individual": {
+        "individual_id": 612,
+        "genome": {
+          "energy_efficiency_threshold": 0.16543862939593026,
+          "value_threshold": 0.3369447392706325,
+          "stable_preference_threshold": 0.08177299394797923,
+          "risk_preference": 0.026007609947606203,
+          "exploration_rate": 0.09231190364729003
+        },
+        "fitness": 0.5528851428106405,
+        "generation_created": 31
+      },
+      "selection_strategy": "ElitismSelection",
+      "mutation_rate": 0.1,
+      "elapsed_time": 1770294974.012179
+    },
+    {
+      "generation": 31,
+      "population_size": 20,
+      "avg_fitness": 0.4514753435904224,
+      "max_fitness": 0.5340578223768335,
+      "min_fitness": 0.3631233835963413,
+      "std_fitness": 0.04165032263146418,
+      "best_individual": {
+        "individual_id": 621,
+        "genome": {
+          "energy_efficiency_threshold": 0.16543862939593026,
+          "value_threshold": 0.30618024031022806,
+          "stable_preference_threshold": 0.08177299394797923,
+          "risk_preference": 0.003972326930188452,
+          "exploration_rate": 0.09231190364729003
+        },
+        "fitness": 0.5340578223768335,
+        "generation_created": 32
+      },
+      "selection_strategy": "ElitismSelection",
+      "mutation_rate": 0.1,
+      "elapsed_time": 1770294974.0131822
+    },
+    {
+      "generation": 32,
+      "population_size": 20,
+      "avg_fitness": 0.4800318291375736,
+      "max_fitness": 0.545929538932253,
+      "min_fitness": 0.37846529710020094,
+      "std_fitness": 0.04705684758402367,
+      "best_individual": {
+        "individual_id": 649,
+        "genome": {
+          "energy_efficiency_threshold": 0.16543862939593026,
+          "value_threshold": 0.30618024031022806,
+          "stable_preference_threshold": 0.08177299394797923,
+          "risk_preference": 0.003972326930188452,
+          "exploration_rate": 0.09231190364729003
+        },
+        "fitness": 0.545929538932253,
+        "generation_created": 33
+      },
+      "selection_strategy": "ElitismSelection",
+      "mutation_rate": 0.1,
+      "elapsed_time": 1770294974.0141814
+    },
+    {
+      "generation": 33,
+      "population_size": 20,
+      "avg_fitness": 0.4643523882873444,
+      "max_fitness": 0.582794959212177,
+      "min_fitness": 0.381544883140127,
+      "std_fitness": 0.04322650591708552,
+      "best_individual": {
+        "individual_id": 663,
+        "genome": {
+          "energy_efficiency_threshold": 0.16543862939593026,
+          "value_threshold": 0.3,
+          "stable_preference_threshold": 0.08177299394797923,
+          "risk_preference": 0.0,
+          "exploration_rate": 0.09231190364729003
+        },
+        "fitness": 0.582794959212177,
+        "generation_created": 34
+      },
+      "selection_strategy": "ElitismSelection",
+      "mutation_rate": 0.1,
+      "elapsed_time": 1770294974.0151782
+    },
+    {
+      "generation": 34,
+      "population_size": 20,
+      "avg_fitness": 0.4608742048941901,
+      "max_fitness": 0.5389328013843276,
+      "min_fitness": 0.37858872345210337,
+      "std_fitness": 0.04552086414773673,
+      "best_individual": {
+        "individual_id": 685,
+        "genome": {
+          "energy_efficiency_threshold": 0.16543862939593026,
+          "value_threshold": 0.30618024031022806,
+          "stable_preference_threshold": 0.08177299394797923,
+          "risk_preference": 0.0,
+          "exploration_rate": 0.009428455555634027
+        },
+        "fitness": 0.5389328013843276,
+        "generation_created": 35
+      },
+      "selection_strategy": "ElitismSelection",
+      "mutation_rate": 0.1,
+      "elapsed_time": 1770294974.0171788
+    },
+    {
+      "generation": 35,
+      "population_size": 20,
+      "avg_fitness": 0.4758542515827713,
+      "max_fitness": 0.5799245464043867,
+      "min_fitness": 0.3944585804811507,
+      "std_fitness": 0.05241462604434355,
+      "best_individual": {
+        "individual_id": 708,
+        "genome": {
+          "energy_efficiency_threshold": 0.16543862939593026,
+          "value_threshold": 0.30618024031022806,
+          "stable_preference_threshold": 0.08177299394797923,
+          "risk_preference": 0.003972326930188452,
+          "exploration_rate": 0.09231190364729003
+        },
+        "fitness": 0.5799245464043867,
+        "generation_created": 36
+      },
+      "selection_strategy": "ElitismSelection",
+      "mutation_rate": 0.1,
+      "elapsed_time": 1770294974.018178
+    },
+    {
+      "generation": 36,
+      "population_size": 20,
+      "avg_fitness": 0.466291540837724,
+      "max_fitness": 0.5822068579039151,
+      "min_fitness": 0.3306696065896096,
+      "std_fitness": 0.056406299007675034,
+      "best_individual": {
+        "individual_id": 735,
+        "genome": {
+          "energy_efficiency_threshold": 0.16543862939593026,
+          "value_threshold": 0.30618024031022806,
+          "stable_preference_threshold": 0.08177299394797923,
+          "risk_preference": 0.003972326930188452,
+          "exploration_rate": 0.09231190364729003
+        },
+        "fitness": 0.5822068579039151,
+        "generation_created": 37
+      },
+      "selection_strategy": "ElitismSelection",
+      "mutation_rate": 0.1,
+      "elapsed_time": 1770294974.0191789
+    },
+    {
+      "generation": 37,
+      "population_size": 20,
+      "avg_fitness": 0.46091076942044445,
+      "max_fitness": 0.5510822793382492,
+      "min_fitness": 0.38798236791212715,
+      "std_fitness": 0.04226838139563297,
+      "best_individual": {
+        "individual_id": 742,
+        "genome": {
+          "energy_efficiency_threshold": 0.16543862939593026,
+          "value_threshold": 0.30618024031022806,
+          "stable_preference_threshold": 0.08177299394797923,
+          "risk_preference": 0.0,
+          "exploration_rate": 0.09231190364729003
+        },
+        "fitness": 0.5510822793382492,
+        "generation_created": 38
+      },
+      "selection_strategy": "ElitismSelection",
+      "mutation_rate": 0.1,
+      "elapsed_time": 1770294974.0201795
+    },
+    {
+      "generation": 38,
+      "population_size": 20,
+      "avg_fitness": 0.4693130581854834,
+      "max_fitness": 0.5723035997046619,
+      "min_fitness": 0.37488483797222855,
+      "std_fitness": 0.05754948008508338,
+      "best_individual": {
+        "individual_id": 764,
+        "genome": {
+          "energy_efficiency_threshold": 0.16543862939593026,
+          "value_threshold": 0.3064271971036999,
+          "stable_preference_threshold": 0.08177299394797923,
+          "risk_preference": 0.0,
+          "exploration_rate": 0.10226548502013974
+        },
+        "fitness": 0.5723035997046619,
+        "generation_created": 39
+      },
+      "selection_strategy": "ElitismSelection",
+      "mutation_rate": 0.1,
+      "elapsed_time": 1770294974.0221796
+    },
+    {
+      "generation": 39,
+      "population_size": 20,
+      "avg_fitness": 0.47511850856998833,
+      "max_fitness": 0.558766679304324,
+      "min_fitness": 0.37019676556739683,
+      "std_fitness": 0.05014963173406052,
+      "best_individual": {
+        "individual_id": 790,
+        "genome": {
+          "energy_efficiency_threshold": 0.1566250739122881,
+          "value_threshold": 0.30618024031022806,
+          "stable_preference_threshold": 0.08177299394797923,
+          "risk_preference": 0.042188332342791596,
+          "exploration_rate": 0.10226548502013974
+        },
+        "fitness": 0.558766679304324,
+        "generation_created": 40
+      },
+      "selection_strategy": "ElitismSelection",
+      "mutation_rate": 0.1,
+      "elapsed_time": 1770294974.02318
+    },
+    {
+      "generation": 40,
+      "population_size": 20,
+      "avg_fitness": 0.45654865044474197,
+      "max_fitness": 0.5262016398383673,
+      "min_fitness": 0.360357222258887,
+      "std_fitness": 0.04364253375910839,
+      "best_individual": {
+        "individual_id": 813,
+        "genome": {
+          "energy_efficiency_threshold": 0.1566250739122881,
+          "value_threshold": 0.30618024031022806,
+          "stable_preference_threshold": 0.08177299394797923,
+          "risk_preference": 0.0,
+          "exploration_rate": 0.10226548502013974
+        },
+        "fitness": 0.5262016398383673,
+        "generation_created": 41
+      },
+      "selection_strategy": "ElitismSelection",
+      "mutation_rate": 0.1,
+      "elapsed_time": 1770294974.0241783
+    },
+    {
+      "generation": 41,
+      "population_size": 20,
+      "avg_fitness": 0.46832036841905134,
+      "max_fitness": 0.5543485519343256,
+      "min_fitness": 0.3755070552452791,
+      "std_fitness": 0.0493003462590808,
+      "best_individual": {
+        "individual_id": 839,
+        "genome": {
+          "energy_efficiency_threshold": 0.1566250739122881,
+          "value_threshold": 0.30618024031022806,
+          "stable_preference_threshold": 0.060770090526631765,
+          "risk_preference": 0.0,
+          "exploration_rate": 0.10226548502013974
+        },
+        "fitness": 0.5543485519343256,
+        "generation_created": 42
+      },
+      "selection_strategy": "ElitismSelection",
+      "mutation_rate": 0.1,
+      "elapsed_time": 1770294974.0261805
+    },
+    {
+      "generation": 42,
+      "population_size": 20,
+      "avg_fitness": 0.47926915689217986,
+      "max_fitness": 0.6160934478199129,
+      "min_fitness": 0.32554192737711074,
+      "std_fitness": 0.05651078565481149,
+      "best_individual": {
+        "individual_id": 840,
+        "genome": {
+          "energy_efficiency_threshold": 0.1566250739122881,
+          "value_threshold": 0.30618024031022806,
+          "stable_preference_threshold": 0.060770090526631765,
+          "risk_preference": 0.0,
+          "exploration_rate": 0.10226548502013974
+        },
+        "fitness": 0.6160934478199129,
+        "generation_created": 43
+      },
+      "selection_strategy": "ElitismSelection",
+      "mutation_rate": 0.1,
+      "elapsed_time": 1770294974.0271792
+    },
+    {
+      "generation": 43,
+      "population_size": 20,
+      "avg_fitness": 0.46465154741498765,
+      "max_fitness": 0.5922410298013014,
+      "min_fitness": 0.3385844793665502,
+      "std_fitness": 0.06909137562046641,
+      "best_individual": {
+        "individual_id": 865,
+        "genome": {
+          "energy_efficiency_threshold": 0.1566250739122881,
+          "value_threshold": 0.30618024031022806,
+          "stable_preference_threshold": 0.07113971290918539,
+          "risk_preference": 0.0,
+          "exploration_rate": 0.18599625927698044
+        },
+        "fitness": 0.5922410298013014,
+        "generation_created": 44
+      },
+      "selection_strategy": "ElitismSelection",
+      "mutation_rate": 0.1,
+      "elapsed_time": 1770294974.028179
+    },
+    {
+      "generation": 44,
+      "population_size": 20,
+      "avg_fitness": 0.4801124462937069,
+      "max_fitness": 0.5595483488642644,
+      "min_fitness": 0.3992326100919583,
+      "std_fitness": 0.04199705279542298,
+      "best_individual": {
+        "individual_id": 899,
+        "genome": {
+          "energy_efficiency_threshold": 0.16543862939593026,
+          "value_threshold": 0.32130335456379544,
+          "stable_preference_threshold": 0.07298130052896565,
+          "risk_preference": 0.0,
+          "exploration_rate": 0.1502786499484129
+        },
+        "fitness": 0.5595483488642644,
+        "generation_created": 45
+      },
+      "selection_strategy": "ElitismSelection",
+      "mutation_rate": 0.1,
+      "elapsed_time": 1770294974.0291786
+    },
+    {
+      "generation": 45,
+      "population_size": 20,
+      "avg_fitness": 0.4870969465765879,
+      "max_fitness": 0.6379252562489319,
+      "min_fitness": 0.3814451427188532,
+      "std_fitness": 0.06349313773025728,
+      "best_individual": {
+        "individual_id": 902,
+        "genome": {
+          "energy_efficiency_threshold": 0.15070380253386065,
+          "value_threshold": 0.30618024031022806,
+          "stable_preference_threshold": 0.07113971290918539,
+          "risk_preference": 0.0,
+          "exploration_rate": 0.18599625927698044
+        },
+        "fitness": 0.6379252562489319,
+        "generation_created": 46
+      },
+      "selection_strategy": "ElitismSelection",
+      "mutation_rate": 0.1,
+      "elapsed_time": 1770294974.0311785
+    },
+    {
+      "generation": 46,
+      "population_size": 20,
+      "avg_fitness": 0.49202614025482083,
+      "max_fitness": 0.5613378621635455,
+      "min_fitness": 0.4009811356419332,
+      "std_fitness": 0.04317540595551571,
+      "best_individual": {
+        "individual_id": 937,
+        "genome": {
+          "energy_efficiency_threshold": 0.18339543265807018,
+          "value_threshold": 0.3,
+          "stable_preference_threshold": 0.07298130052896565,
+          "risk_preference": 0.0,
+          "exploration_rate": 0.18599625927698044
+        },
+        "fitness": 0.5613378621635455,
+        "generation_created": 47
+      },
+      "selection_strategy": "ElitismSelection",
+      "mutation_rate": 0.1,
+      "elapsed_time": 1770294974.0321367
+    },
+    {
+      "generation": 47,
+      "population_size": 20,
+      "avg_fitness": 0.5146688976694341,
+      "max_fitness": 0.5886643844898326,
+      "min_fitness": 0.42725552138747,
+      "std_fitness": 0.04332942469644657,
+      "best_individual": {
+        "individual_id": 955,
+        "genome": {
+          "energy_efficiency_threshold": 0.15070380253386065,
+          "value_threshold": 0.32130335456379544,
+          "stable_preference_threshold": 0.07298130052896565,
+          "risk_preference": 0.0,
+          "exploration_rate": 0.18599625927698044
+        },
+        "fitness": 0.5886643844898326,
+        "generation_created": 48
+      },
+      "selection_strategy": "ElitismSelection",
+      "mutation_rate": 0.1,
+      "elapsed_time": 1770294974.0336466
+    },
+    {
+      "generation": 48,
+      "population_size": 20,
+      "avg_fitness": 0.4865703505442067,
+      "max_fitness": 0.6606749415016293,
+      "min_fitness": 0.37927637020889826,
+      "std_fitness": 0.062066041282017176,
+      "best_individual": {
+        "individual_id": 974,
+        "genome": {
+          "energy_efficiency_threshold": 0.17195820172044562,
+          "value_threshold": 0.3,
+          "stable_preference_threshold": 0.07298130052896565,
+          "risk_preference": 0.0,
+          "exploration_rate": 0.18599625927698044
+        },
+        "fitness": 0.6606749415016293,
+        "generation_created": 49
+      },
+      "selection_strategy": "ElitismSelection",
+      "mutation_rate": 0.1,
+      "elapsed_time": 1770294974.0346467
+    },
+    {
+      "generation": 49,
+      "population_size": 20,
+      "avg_fitness": 0.49298260494628604,
+      "max_fitness": 0.6051533875593984,
+      "min_fitness": 0.3836877403544581,
+      "std_fitness": 0.05554302952298656,
+      "best_individual": {
+        "individual_id": 988,
+        "genome": {
+          "energy_efficiency_threshold": 0.18339543265807018,
+          "value_threshold": 0.30618024031022806,
+          "stable_preference_threshold": 0.07298130052896565,
+          "risk_preference": 0.0,
+          "exploration_rate": 0.18599625927698044
+        },
+        "fitness": 0.6051533875593984,
+        "generation_created": 50
+      },
+      "selection_strategy": "ElitismSelection",
+      "mutation_rate": 0.1,
+      "elapsed_time": 1770294974.0356467
+    },
+    {
+      "generation": 50,
+      "population_size": 20,
+      "avg_fitness": 0.49945462625777604,
+      "max_fitness": 0.5994216588897765,
+      "min_fitness": 0.43811481567590577,
+      "std_fitness": 0.05165462770353231,
+      "best_individual": {
+        "individual_id": 1005,
+        "genome": {
+          "energy_efficiency_threshold": 0.16543862939593026,
+          "value_threshold": 0.30618024031022806,
+          "stable_preference_threshold": 0.07298130052896565,
+          "risk_preference": 0.0,
+          "exploration_rate": 0.18599625927698044
+        },
+        "fitness": 0.5994216588897765,
+        "generation_created": 51
+      },
+      "selection_strategy": "ElitismSelection",
+      "mutation_rate": 0.1,
+      "elapsed_time": 1770294974.0366468
+    }
+  ],
+  "evaluation_stats": {
+    "total_evaluations": 1020
+  },
+  "validation": {
+    "generations_met": true,
+    "evolution_progressed": true,
+    "best_fitness_achieved": true
+  }
+}

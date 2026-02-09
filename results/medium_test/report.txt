@@ -1,0 +1,14 @@
+============================================================
+Stress Test Report: medium_test
+Time: 2026-02-05T15:33:43.130952
+============================================================
+
+Initial State:
+  Survival Rate: 1.000
+  Active Agents: 16
+
+Final State:
+  Survival Rate: 7.938
+  Active Agents: 127
+  Total Energy: 228014.09
+  Rejection Rate: 18.3%

@@ -1,0 +1,14 @@
+{
+  "status": {
+    "strategies": 3,
+    "weight_history": 3,
+    "confidence_enabled": true,
+    "transfer_enabled": true
+  },
+  "sample_result": {
+    "strategy": "exploit",
+    "confidence": 0.8999999999999999,
+    "risk": "low",
+    "timestamp": "2026-02-05T22:16:24.757583"
+  }
+}
